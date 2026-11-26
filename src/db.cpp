@@ -43,7 +43,14 @@ static std::string join(const std::vector<std::string>& v, const std::string& de
     for (auto& s : v) { if (!result.empty()) result += delimiter; result += s; }
     return result;
 }
-static fs::path dataDir() { return fs::u8path(setting("GREENSTORE_DATA","data")); }
+static fs::path dataDir() {
+#ifdef _WIN32
+    const wchar_t* path = _wgetenv(L"GREENSTORE_DATA");
+    return path && *path ? fs::path(path) : fs::path(L"data");
+#else
+    return fs::u8path(setting("GREENSTORE_DATA", "data"));
+#endif
+}
 
 #ifdef _WIN32
 static std::wstring wide(const std::string& s) {
