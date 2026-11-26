@@ -63,9 +63,17 @@ static std::string utf8(const std::wstring& w) {
 }
 static void check(SQLRETURN r, SQLSMALLINT type, SQLHANDLE handle) {
     if (SQL_SUCCEEDED(r)) return;
-    SQLWCHAR state[8]{}, msg[700]{}; SQLSMALLINT used=0; SQLINTEGER native=0;
-    SQLGetDiagRecW(type,handle,1,state,&native,msg,699,&used);
-    throw std::runtime_error("ODBC "+utf8(state)+": "+utf8(msg));
+    std::string message;
+    for (SQLSMALLINT record = 1; handle && record <= 32; ++record) {
+        SQLWCHAR state[6]{}, detail[2048]{};
+        SQLSMALLINT length = 0;
+        SQLINTEGER native = 0;
+        auto result = SQLGetDiagRecW(type, handle, record, state, &native, detail, 2048, &length);
+        if (!SQL_SUCCEEDED(result)) break;
+        if (!message.empty()) message += "\n";
+        message += "ODBC " + utf8(state) + " (" + std::to_string(native) + "): " + utf8(detail);
+    }
+    throw std::runtime_error(message.empty() ? "ODBC: diagnostic unavailable" : message);
 }
 static std::string dialect(const std::string& sql) {
     static const std::regex identifier([] {
@@ -218,14 +226,32 @@ Database::Database(std::string kind,bool write):impl(std::make_unique<Impl>()),e
     }else if(engine=="access"){
         auto path=fs::absolute(dataDir()/"Greenstore.accdb");
         if(!fs::exists(path))throw std::runtime_error("Отсутствует Greenstore.accdb");
-        std::wstring dbq;
-        for(wchar_t c:path.wstring()){dbq+=c;if(c==L'}')dbq+=c;}
-        connection=L"DRIVER={Microsoft Access Driver (*.mdb, *.accdb)};DBQ={"+dbq+L"};";
+        auto dbq = path.lexically_normal().wstring();
+        // ACE treats braces around an ordinary DBQ as part of the file name.
+        // A short path is useful for names containing an ODBC delimiter.
+        if (dbq.find(L';') != std::wstring::npos) {
+            DWORD n = GetShortPathNameW(dbq.c_str(), nullptr, 0);
+            std::wstring shortPath(n, L'\0');
+            DWORD used = n ? GetShortPathNameW(dbq.c_str(), shortPath.data(), n) : 0;
+            if (!used || used >= n || shortPath.find(L';') != std::wstring::npos)
+                throw std::runtime_error("Для базы Access выберите каталог без точки с запятой: " + utf8(dbq));
+            shortPath.resize(used);
+            dbq = std::move(shortPath);
+        }
+        connection = L"DRIVER={Microsoft Access Driver (*.mdb, *.accdb)};DBQ=" + dbq + L";";
     }else throw std::runtime_error("Неизвестная СУБД");
     check(SQLAllocHandle(SQL_HANDLE_ENV,SQL_NULL_HANDLE,&impl->env),SQL_HANDLE_ENV,impl->env);
     check(SQLSetEnvAttr(impl->env,SQL_ATTR_ODBC_VERSION,(SQLPOINTER)SQL_OV_ODBC3,0),SQL_HANDLE_ENV,impl->env);
     check(SQLAllocHandle(SQL_HANDLE_DBC,impl->env,&impl->conn),SQL_HANDLE_ENV,impl->env);
-    check(SQLDriverConnectW(impl->conn,nullptr,connection.data(),SQL_NTS,nullptr,0,nullptr,SQL_DRIVER_NOPROMPT),SQL_HANDLE_DBC,impl->conn);
+    auto opened = SQLDriverConnectW(impl->conn, nullptr, connection.data(), SQL_NTS,
+                                    nullptr, 0, nullptr, SQL_DRIVER_NOPROMPT);
+    try {
+        check(opened, SQL_HANDLE_DBC, impl->conn);
+    } catch (const std::exception& error) {
+        if (engine != "access") throw;
+        auto file = fs::absolute(dataDir() / "Greenstore.accdb").lexically_normal();
+        throw std::runtime_error("Не удалось открыть базу Access: " + file.u8string() + "\n" + error.what());
+    }
     impl->connected=true;
     check(SQLSetConnectAttr(impl->conn,SQL_ATTR_AUTOCOMMIT,(SQLPOINTER)SQL_AUTOCOMMIT_OFF,0),SQL_HANDLE_DBC,impl->conn);
 #else
