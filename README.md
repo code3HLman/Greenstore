@@ -69,7 +69,7 @@ run.cmd
 | src/db.cpp | Схема, транзакции, SQLite, Access и PostgreSQL через ODBC в Windows. |
 | src/crypto.cpp | Генерация идентификаторов, хэширование паролей и токенов с помощью системных криптобиблиотек. |
 | static/ | Интерфейс покупателя и администратора. |
-| third_party/ | cpp-httplib 0.23.1, nlohmann/json 3.12.0 и заголовок SQLite. Лицензии приложены. |
+| third_party/ | cpp-httplib 0.22.0, nlohmann/json 3.12.0 и заголовок SQLite. Лицензии приложены. |
 
 ## Сборка в Linux
 

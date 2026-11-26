@@ -6,6 +6,7 @@ jobs:
   build:
     runs-on: windows-2022
     strategy:
+      fail-fast: false
       matrix:
         platform: [x64, x86]
     steps:
@@ -35,6 +36,19 @@ jobs:
           New-Item -ItemType Directory package
           Copy-Item $exe, 'static', 'catalog.json', 'README.md', 'run.cmd', 'admin.cmd' package -Recurse
           Copy-Item third_party/*license.txt package
+      - name: Check native Access when a compatible ACE driver is installed
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $arch = if ('${{ matrix.platform }}' -eq 'x86') { '32-bit' } else { '64-bit' }
+          $driver = Get-OdbcDriver -Platform $arch | Where-Object { $_.Name -like 'Microsoft Access Driver (*' -and $_.Name -match 'accdb' }
+          if (!$driver) { Write-Host "No matching ACE driver on this runner"; exit 0 }
+          $env:GREENSTORE_DB = 'access'
+          $env:GREENSTORE_DATA = Join-Path $env:RUNNER_TEMP 'access-check'
+          & ./package/Greenstore.exe init
+          if ($LASTEXITCODE -ne 0) { throw 'Native Access initialization failed' }
+          New-Item -ItemType Directory package/data
+          Copy-Item "$env:GREENSTORE_DATA/Greenstore.accdb" package/data/
       - uses: actions/upload-artifact@v4
         with:
           name: Greenstore-Windows-${{ matrix.platform }}
