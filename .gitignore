@@ -1,0 +1,10 @@
+build/
+.vs/
+*.user
+*.exe
+*.obj
+*.pdb
+data/*
+!data/.gitkeep
+*.laccdb
+.env
