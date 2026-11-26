@@ -1,0 +1,41 @@
+name: Build Windows shop
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: windows-2022
+    strategy:
+      matrix:
+        platform: [x64, x86]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: microsoft/setup-msbuild@v2
+      - name: Build C++17 release
+        run: msbuild Greenstore.sln /m /p:Configuration=Release /p:Platform=${{ matrix.platform }}
+      - name: Check catalog and prepare downloadable app
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $platform = if ('${{ matrix.platform }}' -eq 'x86') { 'Win32' } else { 'x64' }
+          $exe = (Resolve-Path "build/$platform/Release/Greenstore.exe").Path
+          $env:GREENSTORE_DB = 'sqlite'
+          $env:GREENSTORE_DATA = Join-Path $env:RUNNER_TEMP 'shop-check'
+          & $exe init
+          if ($LASTEXITCODE -ne 0) { throw 'Database initialization failed' }
+          $process = Start-Process $exe -PassThru -NoNewWindow
+          try {
+            $catalog = $null
+            foreach ($attempt in 1..20) {
+              try { $catalog = Invoke-RestMethod 'http://127.0.0.1:8000/api/catalog'; break }
+              catch { Start-Sleep -Milliseconds 500 }
+            }
+            if ($catalog.products.Count -ne 32) { throw 'Expected 32 products' }
+          } finally { if (!$process.HasExited) { Stop-Process -Id $process.Id } }
+          New-Item -ItemType Directory package
+          Copy-Item $exe, 'static', 'catalog.json', 'README.md', 'run.cmd', 'admin.cmd' package -Recurse
+          Copy-Item third_party/*license.txt package
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Greenstore-Windows-${{ matrix.platform }}
+          path: package/

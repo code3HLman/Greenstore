@@ -1,0 +1,290 @@
+[
+  {
+    "pid": "GS-0001",
+    "category": "gpu",
+    "title": "MSI GeForce RTX 4060 VENTUS 2X BLACK 8G OC",
+    "specs": "8 ГБ GDDR6 · PCIe 4.0",
+    "price": 37990,
+    "stock": 5,
+    "active": 1
+  },
+  {
+    "pid": "GS-0002",
+    "category": "cpu",
+    "title": "AMD Ryzen 5 7600",
+    "specs": "6 ядер · 12 потоков · AM5",
+    "price": 18490,
+    "stock": 12,
+    "active": 1
+  },
+  {
+    "pid": "GS-0003",
+    "category": "ram",
+    "title": "Kingston FURY Beast 32 ГБ DDR5",
+    "specs": "2 × 16 ГБ · 6000 МТ/с · DIMM",
+    "price": 11490,
+    "stock": 19,
+    "active": 1
+  },
+  {
+    "pid": "GS-0004",
+    "category": "ssd",
+    "title": "Samsung 990 PRO 1 ТБ",
+    "specs": "NVMe · M.2 2280 · PCIe 4.0",
+    "price": 10990,
+    "stock": 26,
+    "active": 1
+  },
+  {
+    "pid": "GS-0005",
+    "category": "board",
+    "title": "MSI PRO B650M-A WIFI",
+    "specs": "AMD B650 · AM5 · DDR5 · microATX",
+    "price": 17490,
+    "stock": 9,
+    "active": 1
+  },
+  {
+    "pid": "GS-0006",
+    "category": "psu",
+    "title": "Corsair RM750e",
+    "specs": "750 Вт · 80 PLUS Gold · модульный",
+    "price": 11490,
+    "stock": 16,
+    "active": 1
+  },
+  {
+    "pid": "GS-0007",
+    "category": "case",
+    "title": "Fractal Design Pop Air",
+    "specs": "Mid Tower · ATX · сетчатая передняя панель",
+    "price": 9990,
+    "stock": 23,
+    "active": 1
+  },
+  {
+    "pid": "GS-0008",
+    "category": "cooler",
+    "title": "DeepCool AK400",
+    "specs": "Башенный кулер · 120 мм · 4 тепловые трубки",
+    "price": 3290,
+    "stock": 6,
+    "active": 1
+  },
+  {
+    "pid": "GS-0009",
+    "category": "gpu",
+    "title": "Sapphire PULSE Radeon RX 7600",
+    "specs": "8 ГБ GDDR6 · PCIe 4.0",
+    "price": 30990,
+    "stock": 13,
+    "active": 1
+  },
+  {
+    "pid": "GS-0010",
+    "category": "cpu",
+    "title": "Intel Core i5-12400F",
+    "specs": "6 ядер · 12 потоков · LGA1700",
+    "price": 11990,
+    "stock": 20,
+    "active": 1
+  },
+  {
+    "pid": "GS-0011",
+    "category": "ram",
+    "title": "Corsair Vengeance LPX 16 ГБ",
+    "specs": "2 × 8 ГБ · DDR4-3200 · DIMM",
+    "price": 4290,
+    "stock": 27,
+    "active": 1
+  },
+  {
+    "pid": "GS-0012",
+    "category": "ssd",
+    "title": "WD Blue SN580 1 ТБ",
+    "specs": "NVMe · M.2 2280 · PCIe 4.0",
+    "price": 6990,
+    "stock": 10,
+    "active": 1
+  },
+  {
+    "pid": "GS-0013",
+    "category": "board",
+    "title": "ASUS PRIME B550M-K",
+    "specs": "AMD B550 · AM4 · DDR4 · microATX",
+    "price": 9490,
+    "stock": 17,
+    "active": 1
+  },
+  {
+    "pid": "GS-0014",
+    "category": "psu",
+    "title": "be quiet! System Power 10 650W",
+    "specs": "650 Вт · 80 PLUS Bronze · ATX",
+    "price": 6790,
+    "stock": 24,
+    "active": 1
+  },
+  {
+    "pid": "GS-0015",
+    "category": "case",
+    "title": "DeepCool CH370",
+    "specs": "Mini Tower · microATX · закалённое стекло",
+    "price": 5490,
+    "stock": 7,
+    "active": 1
+  },
+  {
+    "pid": "GS-0016",
+    "category": "cooler",
+    "title": "DeepCool AK620",
+    "specs": "Две секции · 2 × 120 мм · 6 тепловых трубок",
+    "price": 6790,
+    "stock": 14,
+    "active": 1
+  },
+  {
+    "pid": "GS-0017",
+    "category": "gpu",
+    "title": "Palit GeForce RTX 4070 Dual",
+    "specs": "12 ГБ GDDR6X · PCIe 4.0",
+    "price": 62990,
+    "stock": 21,
+    "active": 1
+  },
+  {
+    "pid": "GS-0018",
+    "category": "cpu",
+    "title": "AMD Ryzen 7 7700",
+    "specs": "8 ядер · 16 потоков · AM5",
+    "price": 25990,
+    "stock": 28,
+    "active": 1
+  },
+  {
+    "pid": "GS-0019",
+    "category": "ram",
+    "title": "Crucial Pro 32 ГБ DDR5",
+    "specs": "2 × 16 ГБ · 5600 МТ/с · DIMM",
+    "price": 9990,
+    "stock": 11,
+    "active": 1
+  },
+  {
+    "pid": "GS-0020",
+    "category": "ssd",
+    "title": "Crucial MX500 500 ГБ",
+    "specs": "SATA III · 2,5 дюйма",
+    "price": 4490,
+    "stock": 18,
+    "active": 1
+  },
+  {
+    "pid": "GS-0021",
+    "category": "board",
+    "title": "Gigabyte B760M DS3H DDR4",
+    "specs": "Intel B760 · LGA1700 · microATX",
+    "price": 12990,
+    "stock": 25,
+    "active": 1
+  },
+  {
+    "pid": "GS-0022",
+    "category": "psu",
+    "title": "DeepCool PK550D",
+    "specs": "550 Вт · 80 PLUS Bronze · ATX",
+    "price": 4490,
+    "stock": 8,
+    "active": 1
+  },
+  {
+    "pid": "GS-0023",
+    "category": "case",
+    "title": "Corsair 4000D Airflow",
+    "specs": "Mid Tower · ATX · закалённое стекло",
+    "price": 10990,
+    "stock": 15,
+    "active": 1
+  },
+  {
+    "pid": "GS-0024",
+    "category": "cooler",
+    "title": "Noctua NH-U12S redux",
+    "specs": "Башенный кулер · 120 мм · PWM",
+    "price": 6790,
+    "stock": 22,
+    "active": 1
+  },
+  {
+    "pid": "GS-0025",
+    "category": "gpu",
+    "title": "Sapphire PULSE Radeon RX 7800 XT",
+    "specs": "16 ГБ GDDR6 · PCIe 4.0",
+    "price": 59990,
+    "stock": 5,
+    "active": 1
+  },
+  {
+    "pid": "GS-0026",
+    "category": "cpu",
+    "title": "Intel Core i7-12700F",
+    "specs": "12 ядер · 20 потоков · LGA1700",
+    "price": 23990,
+    "stock": 12,
+    "active": 1
+  },
+  {
+    "pid": "GS-0027",
+    "category": "ram",
+    "title": "Kingston FURY Beast 16 ГБ DDR4",
+    "specs": "2 × 8 ГБ · 3200 МТ/с · DIMM",
+    "price": 4490,
+    "stock": 19,
+    "active": 1
+  },
+  {
+    "pid": "GS-0028",
+    "category": "ssd",
+    "title": "Kingston KC3000 2 ТБ",
+    "specs": "NVMe · M.2 2280 · PCIe 4.0",
+    "price": 15990,
+    "stock": 26,
+    "active": 1
+  },
+  {
+    "pid": "GS-0029",
+    "category": "board",
+    "title": "ASRock B650M-HDV/M.2",
+    "specs": "AMD B650 · AM5 · DDR5 · microATX",
+    "price": 13990,
+    "stock": 9,
+    "active": 1
+  },
+  {
+    "pid": "GS-0030",
+    "category": "psu",
+    "title": "Seasonic FOCUS GX-850",
+    "specs": "850 Вт · 80 PLUS Gold · модульный",
+    "price": 15990,
+    "stock": 16,
+    "active": 1
+  },
+  {
+    "pid": "GS-0031",
+    "category": "case",
+    "title": "NZXT H5 Flow",
+    "specs": "Mid Tower · ATX · закалённое стекло",
+    "price": 11990,
+    "stock": 23,
+    "active": 1
+  },
+  {
+    "pid": "GS-0032",
+    "category": "cooler",
+    "title": "ARCTIC Liquid Freezer III 240",
+    "specs": "Жидкостное охлаждение · радиатор 240 мм",
+    "price": 9990,
+    "stock": 6,
+    "active": 1
+  }
+]
