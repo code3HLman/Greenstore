@@ -286,5 +286,2417 @@
     "price": 9990,
     "stock": 6,
     "active": 1
+  },
+  {
+    "pid": "GS-0033",
+    "category": "gpu",
+    "title": "Gigabyte WINDFORCE OC SFF GeForce RTX 5070 12 ГБ",
+    "specs": "12 ГБ GDDR7 · PCIe x16 · 282 мм",
+    "price": 61690,
+    "stock": 24,
+    "active": 1
+  },
+  {
+    "pid": "GS-0034",
+    "category": "cpu",
+    "title": "AMD Ryzen 7 9800X3D",
+    "specs": "AM5 · 8 ядер · 5.2 ГГц",
+    "price": 48290,
+    "stock": 16,
+    "active": 1
+  },
+  {
+    "pid": "GS-0035",
+    "category": "ram",
+    "title": "Corsair Vengeance LPX 32 ГБ (2 × 16 ГБ) DDR4-3200 CL16",
+    "specs": "DDR4-3200 · 2 × 16 ГБ · CL16",
+    "price": 26990,
+    "stock": 4,
+    "active": 1
+  },
+  {
+    "pid": "GS-0036",
+    "category": "ssd",
+    "title": "Samsung 980 Pro 2 ТБ",
+    "specs": "2 ТБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 16990,
+    "stock": 19,
+    "active": 1
+  },
+  {
+    "pid": "GS-0037",
+    "category": "board",
+    "title": "MSI MAG B850 TOMAHAWK MAX WIFI",
+    "specs": "AM5 · DDR5 · ATX",
+    "price": 21590,
+    "stock": 28,
+    "active": 1
+  },
+  {
+    "pid": "GS-0038",
+    "category": "psu",
+    "title": "Corsair RM850e (2023) 850 Вт",
+    "specs": "850 Вт · 80+ Gold · ATX",
+    "price": 12290,
+    "stock": 25,
+    "active": 1
+  },
+  {
+    "pid": "GS-0039",
+    "category": "case",
+    "title": "NZXT H9 Flow",
+    "specs": "ATX Mid Tower · Видеокарта до 435 мм",
+    "price": 15190,
+    "stock": 22,
+    "active": 1
+  },
+  {
+    "pid": "GS-0040",
+    "category": "cooler",
+    "title": "Thermalright Peerless Assassin 120 SE",
+    "specs": "Воздушное · 155 мм · 1550 об/мин",
+    "price": 3190,
+    "stock": 26,
+    "active": 1
+  },
+  {
+    "pid": "GS-0041",
+    "category": "gpu",
+    "title": "MSI GeForce RTX 3060 Ventus 2X 12G OC",
+    "specs": "12 ГБ GDDR6 · PCIe x16 · 235 мм",
+    "price": 30790,
+    "stock": 20,
+    "active": 1
+  },
+  {
+    "pid": "GS-0042",
+    "category": "cpu",
+    "title": "AMD Ryzen 7 7800X3D",
+    "specs": "AM5 · 8 ядер · 5 ГГц",
+    "price": 40990,
+    "stock": 3,
+    "active": 1
+  },
+  {
+    "pid": "GS-0043",
+    "category": "ram",
+    "title": "Corsair Vengeance RGB 32 ГБ (2 × 16 ГБ) DDR5-6000 CL36",
+    "specs": "DDR5-6000 · 2 × 16 ГБ · CL36",
+    "price": 45290,
+    "stock": 14,
+    "active": 1
+  },
+  {
+    "pid": "GS-0044",
+    "category": "ssd",
+    "title": "Kingston NV2 1 ТБ",
+    "specs": "1 ТБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 5790,
+    "stock": 25,
+    "active": 1
+  },
+  {
+    "pid": "GS-0045",
+    "category": "board",
+    "title": "ASUS B650E MAX GAMING WIFI W",
+    "specs": "AM5 · DDR5 · ATX",
+    "price": 22690,
+    "stock": 19,
+    "active": 1
+  },
+  {
+    "pid": "GS-0046",
+    "category": "psu",
+    "title": "Corsair RM1000e (2023) 1000 Вт",
+    "specs": "1000 Вт · 80+ Gold · ATX",
+    "price": 17090,
+    "stock": 28,
+    "active": 1
+  },
+  {
+    "pid": "GS-0047",
+    "category": "case",
+    "title": "Montech AIR 903 MAX",
+    "specs": "ATX Mid Tower · Видеокарта до 400 мм",
+    "price": 7090,
+    "stock": 26,
+    "active": 1
+  },
+  {
+    "pid": "GS-0048",
+    "category": "cooler",
+    "title": "NZXT Kraken Elite 360 RGB",
+    "specs": "Жидкостное · 360 мм · 500 - 1800 об/мин",
+    "price": 25790,
+    "stock": 25,
+    "active": 1
+  },
+  {
+    "pid": "GS-0049",
+    "category": "gpu",
+    "title": "ASUS ROG Astral OC GeForce RTX 5090 32 ГБ",
+    "specs": "32 ГБ GDDR7 · PCIe x16 · 358 мм",
+    "price": 376990,
+    "stock": 17,
+    "active": 1
+  },
+  {
+    "pid": "GS-0050",
+    "category": "cpu",
+    "title": "AMD Ryzen 5 9600X",
+    "specs": "AM5 · 6 ядер · 5.4 ГГц",
+    "price": 21290,
+    "stock": 14,
+    "active": 1
+  },
+  {
+    "pid": "GS-0051",
+    "category": "ram",
+    "title": "Crucial Pro 32 ГБ (2 × 16 ГБ) DDR5-6400 CL38",
+    "specs": "DDR5-6400 · 2 × 16 ГБ · CL38",
+    "price": 36990,
+    "stock": 28,
+    "active": 1
+  },
+  {
+    "pid": "GS-0052",
+    "category": "ssd",
+    "title": "Samsung 970 Evo Plus 1 ТБ",
+    "specs": "1 ТБ · M.2-2280 · M.2 PCIe 3 X4",
+    "price": 9290,
+    "stock": 14,
+    "active": 1
+  },
+  {
+    "pid": "GS-0053",
+    "category": "board",
+    "title": "ASUS PRIME B550M-A WIFI II",
+    "specs": "AM4 · DDR4 · microATX",
+    "price": 10290,
+    "stock": 14,
+    "active": 1
+  },
+  {
+    "pid": "GS-0054",
+    "category": "psu",
+    "title": "Corsair RM650 (2023) 650 Вт",
+    "specs": "650 Вт · 80+ Gold · ATX",
+    "price": 8490,
+    "stock": 13,
+    "active": 1
+  },
+  {
+    "pid": "GS-0055",
+    "category": "case",
+    "title": "NZXT H6 Flow",
+    "specs": "ATX Mid Tower · Видеокарта до 365 мм",
+    "price": 10390,
+    "stock": 24,
+    "active": 1
+  },
+  {
+    "pid": "GS-0056",
+    "category": "cooler",
+    "title": "DeepCool GAMMAXX AG400 ARGB",
+    "specs": "Воздушное · 150 мм · 500 - 2000 об/мин",
+    "price": 2790,
+    "stock": 8,
+    "active": 1
+  },
+  {
+    "pid": "GS-0057",
+    "category": "gpu",
+    "title": "MSI SHADOW 2X OC GeForce RTX 5060 8 ГБ",
+    "specs": "8 ГБ GDDR7 · PCIe x16 · 197 мм",
+    "price": 34890,
+    "stock": 6,
+    "active": 1
+  },
+  {
+    "pid": "GS-0058",
+    "category": "cpu",
+    "title": "AMD Ryzen 5 7600X",
+    "specs": "AM5 · 6 ядер · 5.3 ГГц",
+    "price": 20390,
+    "stock": 18,
+    "active": 1
+  },
+  {
+    "pid": "GS-0059",
+    "category": "ram",
+    "title": "Patriot Viper Elite 5 16 ГБ (1 × 16 ГБ) DDR5-6000 CL30",
+    "specs": "DDR5-6000 · 1 × 16 ГБ · CL30",
+    "price": 16190,
+    "stock": 13,
+    "active": 1
+  },
+  {
+    "pid": "GS-0060",
+    "category": "ssd",
+    "title": "Samsung 990 Pro 4 ТБ",
+    "specs": "4 ТБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 29390,
+    "stock": 16,
+    "active": 1
+  },
+  {
+    "pid": "GS-0061",
+    "category": "board",
+    "title": "Gigabyte B850 AORUS ELITE WIFI7",
+    "specs": "AM5 · DDR5 · ATX",
+    "price": 23590,
+    "stock": 6,
+    "active": 1
+  },
+  {
+    "pid": "GS-0062",
+    "category": "psu",
+    "title": "MSI MAG A650BN 650 Вт",
+    "specs": "650 Вт · 80+ Bronze · ATX",
+    "price": 5590,
+    "stock": 4,
+    "active": 1
+  },
+  {
+    "pid": "GS-0063",
+    "category": "case",
+    "title": "Cooler Master MasterBox Q300L",
+    "specs": "MicroATX Mini Tower · Видеокарта до 360 мм",
+    "price": 4490,
+    "stock": 3,
+    "active": 1
+  },
+  {
+    "pid": "GS-0064",
+    "category": "cooler",
+    "title": "Noctua NH-D15 chromax.black",
+    "specs": "Воздушное · 165 мм · 300 - 1500 об/мин",
+    "price": 11390,
+    "stock": 24,
+    "active": 1
+  },
+  {
+    "pid": "GS-0065",
+    "category": "gpu",
+    "title": "Sapphire PULSE Radeon RX 9060 XT 16 ГБ",
+    "specs": "16 ГБ GDDR6 · PCIe x16 · 240 мм",
+    "price": 55890,
+    "stock": 11,
+    "active": 1
+  },
+  {
+    "pid": "GS-0066",
+    "category": "cpu",
+    "title": "AMD Ryzen 9 9950X3D",
+    "specs": "AM5 · 16 ядер · 5.7 ГГц",
+    "price": 69390,
+    "stock": 20,
+    "active": 1
+  },
+  {
+    "pid": "GS-0067",
+    "category": "ram",
+    "title": "Kingston FURY Beast RGB 32 ГБ (2 × 16 ГБ) DDR5-6000 CL30",
+    "specs": "DDR5-6000 · 2 × 16 ГБ · CL30",
+    "price": 50890,
+    "stock": 8,
+    "active": 1
+  },
+  {
+    "pid": "GS-0068",
+    "category": "ssd",
+    "title": "Crucial P3 Plus 1 ТБ",
+    "specs": "1 ТБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 6890,
+    "stock": 22,
+    "active": 1
+  },
+  {
+    "pid": "GS-0069",
+    "category": "board",
+    "title": "ASUS TUF GAMING B850-PLUS WIFI",
+    "specs": "AM5 · DDR5 · ATX",
+    "price": 22590,
+    "stock": 11,
+    "active": 1
+  },
+  {
+    "pid": "GS-0070",
+    "category": "psu",
+    "title": "Corsair CX650M (2021) 650 Вт",
+    "specs": "650 Вт · 80+ Bronze · ATX",
+    "price": 7590,
+    "stock": 17,
+    "active": 1
+  },
+  {
+    "pid": "GS-0071",
+    "category": "case",
+    "title": "Fractal Design North",
+    "specs": "ATX Mid Tower · Видеокарта до 300 мм",
+    "price": 13290,
+    "stock": 11,
+    "active": 1
+  },
+  {
+    "pid": "GS-0072",
+    "category": "cooler",
+    "title": "NZXT Kraken 240",
+    "specs": "Жидкостное · 240 мм · 500 - 1800 об/мин",
+    "price": 11490,
+    "stock": 8,
+    "active": 1
+  },
+  {
+    "pid": "GS-0073",
+    "category": "gpu",
+    "title": "Gigabyte GAMING OC Radeon RX 9070 XT 16 ГБ",
+    "specs": "16 ГБ GDDR6 · PCIe x16 · 288 мм",
+    "price": 75490,
+    "stock": 6,
+    "active": 1
+  },
+  {
+    "pid": "GS-0074",
+    "category": "cpu",
+    "title": "AMD Ryzen 5 5500",
+    "specs": "AM4 · 6 ядер · 4.2 ГГц",
+    "price": 9490,
+    "stock": 21,
+    "active": 1
+  },
+  {
+    "pid": "GS-0075",
+    "category": "ram",
+    "title": "Patriot Viper Venom 32 ГБ (2 × 16 ГБ) DDR5-6000 CL30",
+    "specs": "DDR5-6000 · 2 × 16 ГБ · CL30",
+    "price": 35990,
+    "stock": 4,
+    "active": 1
+  },
+  {
+    "pid": "GS-0076",
+    "category": "ssd",
+    "title": "Samsung 980 Pro 1 ТБ",
+    "specs": "1 ТБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 10090,
+    "stock": 14,
+    "active": 1
+  },
+  {
+    "pid": "GS-0077",
+    "category": "board",
+    "title": "ASUS TUF GAMING B650E-E WIFI",
+    "specs": "AM5 · DDR5 · ATX",
+    "price": 17490,
+    "stock": 17,
+    "active": 1
+  },
+  {
+    "pid": "GS-0078",
+    "category": "psu",
+    "title": "MSI MAG A850GL PCIE5 850 Вт",
+    "specs": "850 Вт · 80+ Gold · ATX",
+    "price": 8490,
+    "stock": 22,
+    "active": 1
+  },
+  {
+    "pid": "GS-0079",
+    "category": "case",
+    "title": "NZXT H6 Flow RGB",
+    "specs": "ATX Mid Tower · Видеокарта до 365 мм",
+    "price": 12590,
+    "stock": 17,
+    "active": 1
+  },
+  {
+    "pid": "GS-0080",
+    "category": "cooler",
+    "title": "Thermalright Phantom Spirit 120 SE",
+    "specs": "Воздушное · 154 мм · 1500 об/мин",
+    "price": 3390,
+    "stock": 22,
+    "active": 1
+  },
+  {
+    "pid": "GS-0081",
+    "category": "gpu",
+    "title": "ASUS DUAL OC GeForce RTX 5060 Ti 16 ГБ",
+    "specs": "16 ГБ GDDR7 · PCIe x16 · 229 мм",
+    "price": 71790,
+    "stock": 26,
+    "active": 1
+  },
+  {
+    "pid": "GS-0082",
+    "category": "cpu",
+    "title": "AMD Ryzen 7 9700X",
+    "specs": "AM5 · 8 ядер · 5.5 ГГц",
+    "price": 33890,
+    "stock": 23,
+    "active": 1
+  },
+  {
+    "pid": "GS-0083",
+    "category": "ram",
+    "title": "Corsair Vengeance RGB 16 ГБ (2 × 8 ГБ) DDR5-5200 CL40",
+    "specs": "DDR5-5200 · 2 × 8 ГБ · CL40",
+    "price": 24090,
+    "stock": 26,
+    "active": 1
+  },
+  {
+    "pid": "GS-0084",
+    "category": "ssd",
+    "title": "Samsung 990 Pro 2 ТБ",
+    "specs": "2 ТБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 17490,
+    "stock": 16,
+    "active": 1
+  },
+  {
+    "pid": "GS-0085",
+    "category": "board",
+    "title": "ASUS ROG STRIX B850-A GAMING WIFI",
+    "specs": "AM5 · DDR5 · ATX",
+    "price": 24690,
+    "stock": 6,
+    "active": 1
+  },
+  {
+    "pid": "GS-0086",
+    "category": "psu",
+    "title": "MSI MAG A550BN 550 Вт",
+    "specs": "550 Вт · 80+ Bronze · ATX",
+    "price": 4690,
+    "stock": 8,
+    "active": 1
+  },
+  {
+    "pid": "GS-0087",
+    "category": "case",
+    "title": "Phanteks XT PRO",
+    "specs": "ATX Mid Tower · Видеокарта до 415 мм",
+    "price": 4690,
+    "stock": 10,
+    "active": 1
+  },
+  {
+    "pid": "GS-0088",
+    "category": "cooler",
+    "title": "DeepCool AK620 ZERO DARK",
+    "specs": "Воздушное · 160 мм · 500 - 1850 об/мин",
+    "price": 5890,
+    "stock": 15,
+    "active": 1
+  },
+  {
+    "pid": "GS-0089",
+    "category": "gpu",
+    "title": "ASUS PRIME OC Radeon RX 9070 XT 16 ГБ",
+    "specs": "16 ГБ GDDR6 · PCIe x16 · 312 мм",
+    "price": 73990,
+    "stock": 20,
+    "active": 1
+  },
+  {
+    "pid": "GS-0090",
+    "category": "cpu",
+    "title": "AMD Ryzen 5 5600",
+    "specs": "AM4 · 6 ядер · 4.4 ГГц",
+    "price": 17590,
+    "stock": 21,
+    "active": 1
+  },
+  {
+    "pid": "GS-0091",
+    "category": "ram",
+    "title": "G.Skill Trident Z5 Neo RGB 64 ГБ (2 × 32 ГБ) DDR5-6000 CL30",
+    "specs": "DDR5-6000 · 2 × 32 ГБ · CL30",
+    "price": 95590,
+    "stock": 7,
+    "active": 1
+  },
+  {
+    "pid": "GS-0092",
+    "category": "ssd",
+    "title": "Crucial P3 Plus 2 ТБ",
+    "specs": "2 ТБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 11890,
+    "stock": 8,
+    "active": 1
+  },
+  {
+    "pid": "GS-0093",
+    "category": "board",
+    "title": "MSI B550M PRO-VDH WIFI",
+    "specs": "AM4 · DDR4 · microATX",
+    "price": 10990,
+    "stock": 11,
+    "active": 1
+  },
+  {
+    "pid": "GS-0094",
+    "category": "psu",
+    "title": "Corsair SF750 750 Вт",
+    "specs": "750 Вт · 80+ Platinum · SFX",
+    "price": 17590,
+    "stock": 28,
+    "active": 1
+  },
+  {
+    "pid": "GS-0095",
+    "category": "case",
+    "title": "Lian Li O11 Dynamic EVO",
+    "specs": "ATX Mid Tower · Видеокарта до 422 мм",
+    "price": 22190,
+    "stock": 24,
+    "active": 1
+  },
+  {
+    "pid": "GS-0096",
+    "category": "cooler",
+    "title": "Cooler Master Hyper 212 Black Edition",
+    "specs": "Воздушное · 159 мм · 650 - 2000 об/мин",
+    "price": 2790,
+    "stock": 6,
+    "active": 1
+  },
+  {
+    "pid": "GS-0097",
+    "category": "gpu",
+    "title": "MSI SHADOW 3X OC GeForce RTX 5080 16 ГБ",
+    "specs": "16 ГБ GDDR7 · PCIe x16 · 303 мм",
+    "price": 124290,
+    "stock": 28,
+    "active": 1
+  },
+  {
+    "pid": "GS-0098",
+    "category": "cpu",
+    "title": "AMD Ryzen 7 7700X",
+    "specs": "AM5 · 8 ядер · 5.4 ГГц",
+    "price": 26190,
+    "stock": 7,
+    "active": 1
+  },
+  {
+    "pid": "GS-0099",
+    "category": "ram",
+    "title": "Crucial Pro 64 ГБ (2 × 32 ГБ) DDR5-6000 CL40",
+    "specs": "DDR5-6000 · 2 × 32 ГБ · CL40",
+    "price": 67790,
+    "stock": 7,
+    "active": 1
+  },
+  {
+    "pid": "GS-0100",
+    "category": "ssd",
+    "title": "Western Digital Black SN850X 2 ТБ",
+    "specs": "2 ТБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 15090,
+    "stock": 22,
+    "active": 1
+  },
+  {
+    "pid": "GS-0101",
+    "category": "board",
+    "title": "Gigabyte A520M K V2",
+    "specs": "AM4 · DDR4 · microATX",
+    "price": 7590,
+    "stock": 19,
+    "active": 1
+  },
+  {
+    "pid": "GS-0102",
+    "category": "psu",
+    "title": "Corsair RM850 850 Вт",
+    "specs": "850 Вт · 80+ Gold · ATX",
+    "price": 11890,
+    "stock": 24,
+    "active": 1
+  },
+  {
+    "pid": "GS-0103",
+    "category": "case",
+    "title": "Phanteks XT PRO ULTRA",
+    "specs": "ATX Mid Tower · Видеокарта до 415 мм",
+    "price": 6590,
+    "stock": 15,
+    "active": 1
+  },
+  {
+    "pid": "GS-0104",
+    "category": "cooler",
+    "title": "Thermalright Assassin X 120 Refined SE",
+    "specs": "Воздушное · 148 мм · 1550 об/мин",
+    "price": 1690,
+    "stock": 8,
+    "active": 1
+  },
+  {
+    "pid": "GS-0105",
+    "category": "gpu",
+    "title": "Intel Limited Edition Arc B580 12 ГБ",
+    "specs": "12 ГБ GDDR6 · PCIe x16 · 272 мм",
+    "price": 38190,
+    "stock": 4,
+    "active": 1
+  },
+  {
+    "pid": "GS-0106",
+    "category": "cpu",
+    "title": "AMD Ryzen 7 5800X",
+    "specs": "AM4 · 8 ядер · 4.7 ГГц",
+    "price": 25590,
+    "stock": 18,
+    "active": 1
+  },
+  {
+    "pid": "GS-0107",
+    "category": "ram",
+    "title": "Corsair Vengeance LPX 16 ГБ (2 × 8 ГБ) DDR4-2666 CL16",
+    "specs": "DDR4-2666 · 2 × 8 ГБ · CL16",
+    "price": 10490,
+    "stock": 25,
+    "active": 1
+  },
+  {
+    "pid": "GS-0108",
+    "category": "ssd",
+    "title": "Mushkin Source HC 16 ТБ",
+    "specs": "16 ТБ · 2,5 дюйма",
+    "price": 218790,
+    "stock": 12,
+    "active": 1
+  },
+  {
+    "pid": "GS-0109",
+    "category": "board",
+    "title": "Gigabyte B650 EAGLE AX",
+    "specs": "AM5 · DDR5 · ATX",
+    "price": 17590,
+    "stock": 23,
+    "active": 1
+  },
+  {
+    "pid": "GS-0110",
+    "category": "psu",
+    "title": "Corsair RM850x (2021) 850 Вт",
+    "specs": "850 Вт · 80+ Gold · ATX",
+    "price": 11890,
+    "stock": 24,
+    "active": 1
+  },
+  {
+    "pid": "GS-0111",
+    "category": "case",
+    "title": "Lian Li LANCOOL 216",
+    "specs": "ATX Mid Tower · Видеокарта до 392 мм",
+    "price": 9490,
+    "stock": 19,
+    "active": 1
+  },
+  {
+    "pid": "GS-0112",
+    "category": "cooler",
+    "title": "Thermalright Peerless Assassin 120 SE WHITE ARGB",
+    "specs": "Воздушное · 155 мм · 1550 об/мин",
+    "price": 3490,
+    "stock": 13,
+    "active": 1
+  },
+  {
+    "pid": "GS-0113",
+    "category": "gpu",
+    "title": "Gigabyte WINDFORCE OC GeForce RTX 5060 8 ГБ PCIe x8",
+    "specs": "8 ГБ GDDR7 · PCIe x8 · 199 мм",
+    "price": 48890,
+    "stock": 18,
+    "active": 1
+  },
+  {
+    "pid": "GS-0114",
+    "category": "cpu",
+    "title": "AMD Ryzen 5 3600",
+    "specs": "AM4 · 6 ядер · 4.2 ГГц",
+    "price": 19390,
+    "stock": 7,
+    "active": 1
+  },
+  {
+    "pid": "GS-0115",
+    "category": "ram",
+    "title": "Crucial Pro Overclocking 32 ГБ (2 × 16 ГБ) DDR5-6400 CL32",
+    "specs": "DDR5-6400 · 2 × 16 ГБ · CL32",
+    "price": 37990,
+    "stock": 24,
+    "active": 1
+  },
+  {
+    "pid": "GS-0116",
+    "category": "ssd",
+    "title": "Kingston NV2 2 ТБ",
+    "specs": "2 ТБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 11190,
+    "stock": 28,
+    "active": 1
+  },
+  {
+    "pid": "GS-0117",
+    "category": "board",
+    "title": "ASUS Z790 GAMING WIFI7",
+    "specs": "LGA1700 · DDR5 · ATX",
+    "price": 16390,
+    "stock": 6,
+    "active": 1
+  },
+  {
+    "pid": "GS-0118",
+    "category": "psu",
+    "title": "Thermaltake Smart 500 Вт",
+    "specs": "500 Вт · 80+ · ATX",
+    "price": 3690,
+    "stock": 5,
+    "active": 1
+  },
+  {
+    "pid": "GS-0119",
+    "category": "case",
+    "title": "Silverstone ALTA F2",
+    "specs": "ATX Full Tower · Видеокарта до 604 мм",
+    "price": 94990,
+    "stock": 26,
+    "active": 1
+  },
+  {
+    "pid": "GS-0120",
+    "category": "cooler",
+    "title": "Noctua NH-D15",
+    "specs": "Воздушное · 165 мм · 300 - 1500 об/мин",
+    "price": 10390,
+    "stock": 3,
+    "active": 1
+  },
+  {
+    "pid": "GS-0121",
+    "category": "gpu",
+    "title": "Inno3D X3 OC GeForce RTX 5090 32 ГБ",
+    "specs": "32 ГБ GDDR7 · PCIe x16 · 333 мм",
+    "price": 869090,
+    "stock": 3,
+    "active": 1
+  },
+  {
+    "pid": "GS-0122",
+    "category": "cpu",
+    "title": "AMD Ryzen 5 5600X",
+    "specs": "AM4 · 6 ядер · 4.6 ГГц",
+    "price": 22490,
+    "stock": 5,
+    "active": 1
+  },
+  {
+    "pid": "GS-0123",
+    "category": "ram",
+    "title": "Crucial Pro Overclocking 32 ГБ (2 × 16 ГБ) DDR5-6000 CL36",
+    "specs": "DDR5-6000 · 2 × 16 ГБ · CL36",
+    "price": 38590,
+    "stock": 20,
+    "active": 1
+  },
+  {
+    "pid": "GS-0124",
+    "category": "ssd",
+    "title": "Western Digital Black SN770 2 ТБ",
+    "specs": "2 ТБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 13090,
+    "stock": 22,
+    "active": 1
+  },
+  {
+    "pid": "GS-0125",
+    "category": "board",
+    "title": "ASUS ROG STRIX B550-F GAMING WIFI II",
+    "specs": "AM4 · DDR4 · ATX",
+    "price": 14390,
+    "stock": 18,
+    "active": 1
+  },
+  {
+    "pid": "GS-0126",
+    "category": "psu",
+    "title": "Cooler Master MWE Gold 850 - V2 850 Вт",
+    "specs": "850 Вт · 80+ Gold · ATX",
+    "price": 8490,
+    "stock": 25,
+    "active": 1
+  },
+  {
+    "pid": "GS-0127",
+    "category": "case",
+    "title": "DeepCool CC560 V2",
+    "specs": "ATX Mid Tower · Видеокарта до 370 мм",
+    "price": 5690,
+    "stock": 10,
+    "active": 1
+  },
+  {
+    "pid": "GS-0128",
+    "category": "cooler",
+    "title": "Thermalright Phantom Spirit 120 SE ARGB",
+    "specs": "Воздушное · 154 мм · 1500 об/мин",
+    "price": 3390,
+    "stock": 14,
+    "active": 1
+  },
+  {
+    "pid": "GS-0129",
+    "category": "gpu",
+    "title": "ASRock Challenger Radeon RX 9070 XT 16 ГБ",
+    "specs": "16 ГБ GDDR6 · PCIe x16 · 290 мм",
+    "price": 74990,
+    "stock": 28,
+    "active": 1
+  },
+  {
+    "pid": "GS-0130",
+    "category": "cpu",
+    "title": "AMD Ryzen 7 5700X",
+    "specs": "AM4 · 8 ядер · 4.6 ГГц",
+    "price": 23690,
+    "stock": 20,
+    "active": 1
+  },
+  {
+    "pid": "GS-0131",
+    "category": "ram",
+    "title": "G.Skill Ripjaws S5 32 ГБ (2 × 16 ГБ) DDR5-6000 CL36",
+    "specs": "DDR5-6000 · 2 × 16 ГБ · CL36",
+    "price": 38990,
+    "stock": 5,
+    "active": 1
+  },
+  {
+    "pid": "GS-0132",
+    "category": "ssd",
+    "title": "Kingston NV2 500 ГБ",
+    "specs": "500 ГБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 4090,
+    "stock": 21,
+    "active": 1
+  },
+  {
+    "pid": "GS-0133",
+    "category": "board",
+    "title": "MSI MAG B650 TOMAHAWK WIFI",
+    "specs": "AM5 · DDR5 · ATX",
+    "price": 22290,
+    "stock": 9,
+    "active": 1
+  },
+  {
+    "pid": "GS-0134",
+    "category": "psu",
+    "title": "Corsair RM1000x (2021) 1000 Вт",
+    "specs": "1000 Вт · 80+ Gold · ATX",
+    "price": 15190,
+    "stock": 10,
+    "active": 1
+  },
+  {
+    "pid": "GS-0135",
+    "category": "case",
+    "title": "Montech AIR 903 BASE",
+    "specs": "ATX Mid Tower · Видеокарта до 400 мм",
+    "price": 6190,
+    "stock": 25,
+    "active": 1
+  },
+  {
+    "pid": "GS-0136",
+    "category": "cooler",
+    "title": "NZXT Kraken 240 RGB",
+    "specs": "Жидкостное · 240 мм · 500 - 1800 об/мин",
+    "price": 16390,
+    "stock": 15,
+    "active": 1
+  },
+  {
+    "pid": "GS-0137",
+    "category": "gpu",
+    "title": "MSI GAMING TRIO OC GeForce RTX 5070 Ti 16 ГБ",
+    "specs": "16 ГБ GDDR7 · PCIe x16 · 338 мм",
+    "price": 172990,
+    "stock": 4,
+    "active": 1
+  },
+  {
+    "pid": "GS-0138",
+    "category": "cpu",
+    "title": "Intel Core i7-14700K",
+    "specs": "LGA1700 · 20 ядер · 5.6 ГГц",
+    "price": 36990,
+    "stock": 23,
+    "active": 1
+  },
+  {
+    "pid": "GS-0139",
+    "category": "ram",
+    "title": "Corsair Vengeance 16 ГБ (2 × 8 ГБ) DDR5-5200 CL40",
+    "specs": "DDR5-5200 · 2 × 8 ГБ · CL40",
+    "price": 23590,
+    "stock": 15,
+    "active": 1
+  },
+  {
+    "pid": "GS-0140",
+    "category": "ssd",
+    "title": "Western Digital Black SN850X 4 ТБ",
+    "specs": "4 ТБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 29790,
+    "stock": 26,
+    "active": 1
+  },
+  {
+    "pid": "GS-0141",
+    "category": "board",
+    "title": "Gigabyte B650M GAMING PLUS WIFI",
+    "specs": "AM5 · DDR5 · microATX",
+    "price": 21690,
+    "stock": 17,
+    "active": 1
+  },
+  {
+    "pid": "GS-0142",
+    "category": "psu",
+    "title": "Thermaltake Smart 600 Вт",
+    "specs": "600 Вт · 80+ · ATX",
+    "price": 3890,
+    "stock": 7,
+    "active": 1
+  },
+  {
+    "pid": "GS-0143",
+    "category": "case",
+    "title": "Lian Li O11 Vision",
+    "specs": "ATX Mid Tower · Видеокарта до 455 мм",
+    "price": 12290,
+    "stock": 9,
+    "active": 1
+  },
+  {
+    "pid": "GS-0144",
+    "category": "cooler",
+    "title": "ID-COOLING SE-214-XT",
+    "specs": "Воздушное · 150 мм · 500 - 1500 об/мин",
+    "price": 1690,
+    "stock": 12,
+    "active": 1
+  },
+  {
+    "pid": "GS-0145",
+    "category": "gpu",
+    "title": "MSI SHADOW 2X OC GeForce RTX 5070 12 ГБ",
+    "specs": "12 ГБ GDDR7 · PCIe x16 · 231 мм",
+    "price": 64690,
+    "stock": 25,
+    "active": 1
+  },
+  {
+    "pid": "GS-0146",
+    "category": "cpu",
+    "title": "AMD Ryzen 9 9900X",
+    "specs": "AM5 · 12 ядер · 5.6 ГГц",
+    "price": 40090,
+    "stock": 7,
+    "active": 1
+  },
+  {
+    "pid": "GS-0147",
+    "category": "ram",
+    "title": "Crucial CT16G56C46U5 16 ГБ (1 × 16 ГБ) DDR5-5600 CL46",
+    "specs": "DDR5-5600 · 1 × 16 ГБ · CL46",
+    "price": 20390,
+    "stock": 6,
+    "active": 1
+  },
+  {
+    "pid": "GS-0148",
+    "category": "ssd",
+    "title": "Silicon Power UD90 2 ТБ",
+    "specs": "2 ТБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 10890,
+    "stock": 22,
+    "active": 1
+  },
+  {
+    "pid": "GS-0149",
+    "category": "board",
+    "title": "ASRock B850M Pro-A WiFi",
+    "specs": "AM5 · DDR5 · microATX",
+    "price": 19790,
+    "stock": 16,
+    "active": 1
+  },
+  {
+    "pid": "GS-0150",
+    "category": "psu",
+    "title": "ASUS ROG THOR 1600T Gaming 1600 Вт",
+    "specs": "1600 Вт · 80+ Titanium · ATX",
+    "price": 66190,
+    "stock": 18,
+    "active": 1
+  },
+  {
+    "pid": "GS-0151",
+    "category": "case",
+    "title": "Corsair 3000D AIRFLOW",
+    "specs": "ATX Mid Tower · Видеокарта до 360 мм",
+    "price": 8090,
+    "stock": 8,
+    "active": 1
+  },
+  {
+    "pid": "GS-0152",
+    "category": "cooler",
+    "title": "Noctua NH-U12S chromax.black",
+    "specs": "Воздушное · 158 мм · 300 - 1500 об/мин",
+    "price": 8490,
+    "stock": 22,
+    "active": 1
+  },
+  {
+    "pid": "GS-0153",
+    "category": "gpu",
+    "title": "PNY OC GeForce RTX 5070 Ti 16 ГБ",
+    "specs": "16 ГБ GDDR7 · PCIe x16 · 300 мм",
+    "price": 122090,
+    "stock": 8,
+    "active": 1
+  },
+  {
+    "pid": "GS-0154",
+    "category": "cpu",
+    "title": "Intel Core i9-14900K",
+    "specs": "LGA1700 · 24 ядер · 6 ГГц",
+    "price": 48190,
+    "stock": 11,
+    "active": 1
+  },
+  {
+    "pid": "GS-0155",
+    "category": "ram",
+    "title": "Corsair Vengeance RGB 192 ГБ (4 × 48 ГБ) DDR5-5200 CL38",
+    "specs": "DDR5-5200 · 4 × 48 ГБ · CL38",
+    "price": 248090,
+    "stock": 13,
+    "active": 1
+  },
+  {
+    "pid": "GS-0156",
+    "category": "ssd",
+    "title": "TEAMGROUP MP44L 2 ТБ",
+    "specs": "2 ТБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 10690,
+    "stock": 24,
+    "active": 1
+  },
+  {
+    "pid": "GS-0157",
+    "category": "board",
+    "title": "MSI PRO B760-P WIFI DDR4",
+    "specs": "LGA1700 · DDR4 · ATX",
+    "price": 27490,
+    "stock": 20,
+    "active": 1
+  },
+  {
+    "pid": "GS-0158",
+    "category": "psu",
+    "title": "MSI MAG A650GL 650 Вт",
+    "specs": "650 Вт · 80+ Gold · ATX",
+    "price": 7590,
+    "stock": 18,
+    "active": 1
+  },
+  {
+    "pid": "GS-0159",
+    "category": "case",
+    "title": "Fractal Design Pop Air RGB",
+    "specs": "ATX Mid Tower · Видеокарта до 405 мм",
+    "price": 8490,
+    "stock": 16,
+    "active": 1
+  },
+  {
+    "pid": "GS-0160",
+    "category": "cooler",
+    "title": "AMD Wraith Prism",
+    "specs": "Воздушное · 93 мм · 2800 об/мин",
+    "price": 5290,
+    "stock": 11,
+    "active": 1
+  },
+  {
+    "pid": "GS-0161",
+    "category": "gpu",
+    "title": "MSI VENTUS 2X XS OC GeForce RTX 3050 8 ГБ",
+    "specs": "8 ГБ GDDR6 · PCIe x16 · 205 мм",
+    "price": 22590,
+    "stock": 21,
+    "active": 1
+  },
+  {
+    "pid": "GS-0162",
+    "category": "cpu",
+    "title": "AMD Ryzen 7 5800XT",
+    "specs": "AM4 · 8 ядер · 4.8 ГГц",
+    "price": 22490,
+    "stock": 21,
+    "active": 1
+  },
+  {
+    "pid": "GS-0163",
+    "category": "ram",
+    "title": "Corsair Dominator Titanium 64 ГБ (2 × 32 ГБ) DDR5-6600 CL32",
+    "specs": "DDR5-6600 · 2 × 32 ГБ · CL32",
+    "price": 10490,
+    "stock": 21,
+    "active": 1
+  },
+  {
+    "pid": "GS-0164",
+    "category": "ssd",
+    "title": "Samsung 870 QVO 8 ТБ",
+    "specs": "8 ТБ · 2,5 дюйма",
+    "price": 56490,
+    "stock": 3,
+    "active": 1
+  },
+  {
+    "pid": "GS-0165",
+    "category": "board",
+    "title": "MSI MAG X870 TOMAHAWK WIFI",
+    "specs": "AM5 · DDR5 · ATX",
+    "price": 26690,
+    "stock": 15,
+    "active": 1
+  },
+  {
+    "pid": "GS-0166",
+    "category": "psu",
+    "title": "MSI MAG A750GL PCIE5 750 Вт",
+    "specs": "750 Вт · 80+ Gold · ATX",
+    "price": 8490,
+    "stock": 26,
+    "active": 1
+  },
+  {
+    "pid": "GS-0167",
+    "category": "case",
+    "title": "Corsair 5000D AIRFLOW",
+    "specs": "ATX Mid Tower · Видеокарта до 420 мм",
+    "price": 15190,
+    "stock": 14,
+    "active": 1
+  },
+  {
+    "pid": "GS-0168",
+    "category": "cooler",
+    "title": "DeepCool LT720 360 мм",
+    "specs": "Жидкостное · 360 мм · 500 - 2250 об/мин",
+    "price": 10390,
+    "stock": 23,
+    "active": 1
+  },
+  {
+    "pid": "GS-0169",
+    "category": "gpu",
+    "title": "ASRock Steel Legend Radeon RX 9070 XT 16 ГБ",
+    "specs": "16 ГБ GDDR6 · PCIe x16 · 298 мм",
+    "price": 92090,
+    "stock": 21,
+    "active": 1
+  },
+  {
+    "pid": "GS-0170",
+    "category": "cpu",
+    "title": "AMD Ryzen 7 5800X3D",
+    "specs": "AM4 · 8 ядер · 4.5 ГГц",
+    "price": 20490,
+    "stock": 14,
+    "active": 1
+  },
+  {
+    "pid": "GS-0171",
+    "category": "ram",
+    "title": "Klevv BOLT X 16 ГБ (2 × 8 ГБ) DDR4-3600 CL18",
+    "specs": "DDR4-3600 · 2 × 8 ГБ · CL18",
+    "price": 12590,
+    "stock": 17,
+    "active": 1
+  },
+  {
+    "pid": "GS-0172",
+    "category": "ssd",
+    "title": "Crucial T700 4 ТБ",
+    "specs": "4 ТБ · M.2-2280 · M.2 PCIe 5 X4",
+    "price": 40590,
+    "stock": 11,
+    "active": 1
+  },
+  {
+    "pid": "GS-0173",
+    "category": "board",
+    "title": "Gigabyte B550M K",
+    "specs": "AM4 · DDR4 · microATX",
+    "price": 9590,
+    "stock": 3,
+    "active": 1
+  },
+  {
+    "pid": "GS-0174",
+    "category": "psu",
+    "title": "Corsair SF850L 850 Вт",
+    "specs": "850 Вт · 80+ Gold · SFX",
+    "price": 14190,
+    "stock": 27,
+    "active": 1
+  },
+  {
+    "pid": "GS-0175",
+    "category": "case",
+    "title": "Montech KING 95 PRO",
+    "specs": "ATX Mid Tower · Видеокарта до 420 мм",
+    "price": 14190,
+    "stock": 3,
+    "active": 1
+  },
+  {
+    "pid": "GS-0176",
+    "category": "cooler",
+    "title": "be quiet! Pure Rock 2 Black",
+    "specs": "Воздушное · 155 мм · 1500 об/мин",
+    "price": 3590,
+    "stock": 8,
+    "active": 1
+  },
+  {
+    "pid": "GS-0177",
+    "category": "gpu",
+    "title": "ASUS PRIME GeForce RTX 5070 12 ГБ",
+    "specs": "12 ГБ GDDR7 · PCIe x16 · 306 мм",
+    "price": 58590,
+    "stock": 7,
+    "active": 1
+  },
+  {
+    "pid": "GS-0178",
+    "category": "cpu",
+    "title": "Intel Core Ultra 7 265K",
+    "specs": "LGA1851 · 20 ядер · 5.5 ГГц",
+    "price": 30990,
+    "stock": 23,
+    "active": 1
+  },
+  {
+    "pid": "GS-0179",
+    "category": "ram",
+    "title": "Corsair Vengeance RGB 32 ГБ (2 × 16 ГБ) DDR5-6000 CL30",
+    "specs": "DDR5-6000 · 2 × 16 ГБ · CL30",
+    "price": 57190,
+    "stock": 11,
+    "active": 1
+  },
+  {
+    "pid": "GS-0180",
+    "category": "ssd",
+    "title": "Samsung 980 1 ТБ",
+    "specs": "1 ТБ · M.2-2280 · M.2 PCIe 3 X4",
+    "price": 8490,
+    "stock": 17,
+    "active": 1
+  },
+  {
+    "pid": "GS-0181",
+    "category": "board",
+    "title": "ASUS ROG CROSSHAIR X870E EXTREME",
+    "specs": "AM5 · DDR5 · E-ATX",
+    "price": 130490,
+    "stock": 15,
+    "active": 1
+  },
+  {
+    "pid": "GS-0182",
+    "category": "psu",
+    "title": "Apevia Galaxy 650 Вт",
+    "specs": "650 Вт · 80+ Gold · ATX",
+    "price": 5190,
+    "stock": 3,
+    "active": 1
+  },
+  {
+    "pid": "GS-0183",
+    "category": "case",
+    "title": "NZXT H7 Flow",
+    "specs": "ATX Mid Tower · Видеокарта до 400 мм",
+    "price": 12290,
+    "stock": 10,
+    "active": 1
+  },
+  {
+    "pid": "GS-0184",
+    "category": "cooler",
+    "title": "NZXT Kraken 360 RGB",
+    "specs": "Жидкостное · 360 мм · 500 - 1800 об/мин",
+    "price": 20890,
+    "stock": 10,
+    "active": 1
+  },
+  {
+    "pid": "GS-0185",
+    "category": "gpu",
+    "title": "Gigabyte WINDFORCE OC SFF GeForce RTX 5080 16 ГБ",
+    "specs": "16 ГБ GDDR7 · PCIe x16 · 304 мм",
+    "price": 163890,
+    "stock": 18,
+    "active": 1
+  },
+  {
+    "pid": "GS-0186",
+    "category": "cpu",
+    "title": "AMD Ryzen 9 7900X",
+    "specs": "AM5 · 12 ядер · 5.6 ГГц",
+    "price": 34490,
+    "stock": 11,
+    "active": 1
+  },
+  {
+    "pid": "GS-0187",
+    "category": "ram",
+    "title": "Corsair Vengeance 32 ГБ (2 × 16 ГБ) DDR5-6000 CL36",
+    "specs": "DDR5-6000 · 2 × 16 ГБ · CL36",
+    "price": 44290,
+    "stock": 27,
+    "active": 1
+  },
+  {
+    "pid": "GS-0188",
+    "category": "ssd",
+    "title": "Crucial T500 2 ТБ",
+    "specs": "2 ТБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 14090,
+    "stock": 21,
+    "active": 1
+  },
+  {
+    "pid": "GS-0189",
+    "category": "board",
+    "title": "Gigabyte B850 GAMING X WIFI6E",
+    "specs": "AM5 · DDR5 · ATX",
+    "price": 19990,
+    "stock": 4,
+    "active": 1
+  },
+  {
+    "pid": "GS-0190",
+    "category": "psu",
+    "title": "Corsair HX1500i (2023) 1500 Вт",
+    "specs": "1500 Вт · 80+ Platinum · ATX",
+    "price": 34190,
+    "stock": 4,
+    "active": 1
+  },
+  {
+    "pid": "GS-0191",
+    "category": "case",
+    "title": "ASUS Prime AP201",
+    "specs": "MicroATX Mini Tower · Видеокарта до 338 мм",
+    "price": 7590,
+    "stock": 9,
+    "active": 1
+  },
+  {
+    "pid": "GS-0192",
+    "category": "cooler",
+    "title": "NZXT Kraken Elite 360",
+    "specs": "Жидкостное · 360 мм · 500 - 1800 об/мин",
+    "price": 25390,
+    "stock": 5,
+    "active": 1
+  },
+  {
+    "pid": "GS-0193",
+    "category": "gpu",
+    "title": "ASUS DUAL Radeon RX 9060 XT 16 ГБ",
+    "specs": "16 ГБ GDDR6 · PCIe x16 · 202 мм",
+    "price": 44190,
+    "stock": 18,
+    "active": 1
+  },
+  {
+    "pid": "GS-0194",
+    "category": "cpu",
+    "title": "Intel Core Ultra 9 285K",
+    "specs": "LGA1851 · 24 ядер · 5.7 ГГц",
+    "price": 59590,
+    "stock": 19,
+    "active": 1
+  },
+  {
+    "pid": "GS-0195",
+    "category": "ram",
+    "title": "Corsair Vengeance 64 ГБ (2 × 32 ГБ) DDR5-5200 CL40",
+    "specs": "DDR5-5200 · 2 × 32 ГБ · CL40",
+    "price": 84890,
+    "stock": 18,
+    "active": 1
+  },
+  {
+    "pid": "GS-0196",
+    "category": "ssd",
+    "title": "Crucial P3 2 ТБ",
+    "specs": "2 ТБ · M.2-2280 · M.2 PCIe 3 X4",
+    "price": 11490,
+    "stock": 25,
+    "active": 1
+  },
+  {
+    "pid": "GS-0197",
+    "category": "board",
+    "title": "Gigabyte B760M GAMING PLUS WIFI DDR4",
+    "specs": "LGA1700 · DDR4 · microATX",
+    "price": 15090,
+    "stock": 5,
+    "active": 1
+  },
+  {
+    "pid": "GS-0198",
+    "category": "psu",
+    "title": "Seasonic FOCUS Plus 650 Gold 650 Вт",
+    "specs": "650 Вт · 80+ Gold · ATX",
+    "price": 9790,
+    "stock": 11,
+    "active": 1
+  },
+  {
+    "pid": "GS-0199",
+    "category": "case",
+    "title": "Fractal Design Pop Mini Air",
+    "specs": "MicroATX Mid Tower · Видеокарта до 365 мм",
+    "price": 8490,
+    "stock": 5,
+    "active": 1
+  },
+  {
+    "pid": "GS-0200",
+    "category": "cooler",
+    "title": "Noctua NH-U12A chromax.black",
+    "specs": "Воздушное · 158 мм · 450 - 2000 об/мин",
+    "price": 12290,
+    "stock": 18,
+    "active": 1
+  },
+  {
+    "pid": "GS-0201",
+    "category": "gpu",
+    "title": "PNY Dual Fan OC GeForce RTX 5060 Ti 16 ГБ",
+    "specs": "16 ГБ GDDR7 · PCIe x16 · 245 мм",
+    "price": 56390,
+    "stock": 11,
+    "active": 1
+  },
+  {
+    "pid": "GS-0202",
+    "category": "cpu",
+    "title": "Intel Core i5-12600KF",
+    "specs": "LGA1700 · 10 ядер · 4.9 ГГц",
+    "price": 17490,
+    "stock": 28,
+    "active": 1
+  },
+  {
+    "pid": "GS-0203",
+    "category": "ram",
+    "title": "Kingston FURY Beast RGB 32 ГБ (2 × 16 ГБ) DDR5-6000 CL34",
+    "specs": "DDR5-6000 · 2 × 16 ГБ · CL34",
+    "price": 40590,
+    "stock": 24,
+    "active": 1
+  },
+  {
+    "pid": "GS-0204",
+    "category": "ssd",
+    "title": "Samsung 990 Pro w/Heatsink 4 ТБ",
+    "specs": "4 ТБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 30390,
+    "stock": 18,
+    "active": 1
+  },
+  {
+    "pid": "GS-0205",
+    "category": "board",
+    "title": "ASUS ROG STRIX X870E-E GAMING WIFI",
+    "specs": "AM5 · DDR5 · ATX",
+    "price": 44190,
+    "stock": 23,
+    "active": 1
+  },
+  {
+    "pid": "GS-0206",
+    "category": "psu",
+    "title": "Seasonic FOCUS GX 750 Вт",
+    "specs": "750 Вт · 80+ Gold · ATX",
+    "price": 8090,
+    "stock": 7,
+    "active": 1
+  },
+  {
+    "pid": "GS-0207",
+    "category": "case",
+    "title": "Lian Li O11D EVO RGB",
+    "specs": "ATX Mid Tower · Видеокарта до 455.7 мм",
+    "price": 15190,
+    "stock": 9,
+    "active": 1
+  },
+  {
+    "pid": "GS-0208",
+    "category": "cooler",
+    "title": "DeepCool AK620 DIGITAL",
+    "specs": "Воздушное · 162 мм · 500 - 1850 об/мин",
+    "price": 7190,
+    "stock": 23,
+    "active": 1
+  },
+  {
+    "pid": "GS-0209",
+    "category": "gpu",
+    "title": "ASUS TUF GAMING OC GeForce RTX 5080 16 ГБ",
+    "specs": "16 ГБ GDDR7 · PCIe x16 · 348 мм",
+    "price": 165690,
+    "stock": 14,
+    "active": 1
+  },
+  {
+    "pid": "GS-0210",
+    "category": "cpu",
+    "title": "Intel Core i5-14600K",
+    "specs": "LGA1700 · 14 ядер · 5.3 ГГц",
+    "price": 28390,
+    "stock": 5,
+    "active": 1
+  },
+  {
+    "pid": "GS-0211",
+    "category": "ram",
+    "title": "Corsair Vengeance RGB 32 ГБ (2 × 16 ГБ) DDR5-6400 CL36",
+    "specs": "DDR5-6400 · 2 × 16 ГБ · CL36",
+    "price": 45190,
+    "stock": 3,
+    "active": 1
+  },
+  {
+    "pid": "GS-0212",
+    "category": "ssd",
+    "title": "Crucial T700 1 ТБ",
+    "specs": "1 ТБ · M.2-2280 · M.2 PCIe 5 X4",
+    "price": 14390,
+    "stock": 22,
+    "active": 1
+  },
+  {
+    "pid": "GS-0213",
+    "category": "board",
+    "title": "ASRock B650M Pro RS WiFi",
+    "specs": "AM5 · DDR5 · microATX",
+    "price": 12290,
+    "stock": 12,
+    "active": 1
+  },
+  {
+    "pid": "GS-0214",
+    "category": "psu",
+    "title": "be quiet! Pure Power 12 M 750 Вт",
+    "specs": "750 Вт · 80+ Gold · ATX",
+    "price": 8490,
+    "stock": 14,
+    "active": 1
+  },
+  {
+    "pid": "GS-0215",
+    "category": "case",
+    "title": "Corsair iCUE 4000X RGB",
+    "specs": "ATX Mid Tower · Видеокарта до 360 мм",
+    "price": 11390,
+    "stock": 8,
+    "active": 1
+  },
+  {
+    "pid": "GS-0216",
+    "category": "cooler",
+    "title": "Lian Li Galahad II Trinity SL-INF 360 мм",
+    "specs": "Жидкостное · 360 мм · 2100 об/мин",
+    "price": 16990,
+    "stock": 28,
+    "active": 1
+  },
+  {
+    "pid": "GS-0217",
+    "category": "gpu",
+    "title": "ASUS PRIME GeForce RTX 5060 Ti 16 ГБ",
+    "specs": "16 ГБ GDDR7 · PCIe x16 · 304 мм",
+    "price": 75390,
+    "stock": 3,
+    "active": 1
+  },
+  {
+    "pid": "GS-0218",
+    "category": "cpu",
+    "title": "Intel Core i7-12700KF",
+    "specs": "LGA1700 · 12 ядер · 5 ГГц",
+    "price": 27390,
+    "stock": 6,
+    "active": 1
+  },
+  {
+    "pid": "GS-0219",
+    "category": "ram",
+    "title": "Corsair Vengeance RGB 128 ГБ (2 × 64 ГБ) DDR5-6400 CL42",
+    "specs": "DDR5-6400 · 2 × 64 ГБ · CL42",
+    "price": 165390,
+    "stock": 12,
+    "active": 1
+  },
+  {
+    "pid": "GS-0220",
+    "category": "ssd",
+    "title": "Samsung 980 Pro 500 ГБ",
+    "specs": "500 ГБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 8490,
+    "stock": 16,
+    "active": 1
+  },
+  {
+    "pid": "GS-0221",
+    "category": "board",
+    "title": "ASUS TUF GAMING B550-PLUS WIFI II",
+    "specs": "AM4 · DDR4 · ATX",
+    "price": 12290,
+    "stock": 18,
+    "active": 1
+  },
+  {
+    "pid": "GS-0222",
+    "category": "psu",
+    "title": "Gigabyte UD750GM 750 Вт",
+    "specs": "750 Вт · 80+ Gold · ATX",
+    "price": 8490,
+    "stock": 11,
+    "active": 1
+  },
+  {
+    "pid": "GS-0223",
+    "category": "case",
+    "title": "Lian Li O11 Dynamic Mini Snow Edition",
+    "specs": "ATX Mid Tower · Видеокарта до 370 мм",
+    "price": 11390,
+    "stock": 5,
+    "active": 1
+  },
+  {
+    "pid": "GS-0224",
+    "category": "cooler",
+    "title": "Cooler Master MasterLiquid 360L Core ARGB 360 мм",
+    "specs": "Жидкостное · 360 мм · 350 - 1750 об/мин",
+    "price": 8090,
+    "stock": 5,
+    "active": 1
+  },
+  {
+    "pid": "GS-0225",
+    "category": "gpu",
+    "title": "MSI GAMING TRIO OC GeForce RTX 5090 32 ГБ",
+    "specs": "32 ГБ GDDR7 · PCIe x16 · 359 мм",
+    "price": 380190,
+    "stock": 26,
+    "active": 1
+  },
+  {
+    "pid": "GS-0226",
+    "category": "cpu",
+    "title": "AMD Ryzen 9 5900X",
+    "specs": "AM4 · 12 ядер · 4.8 ГГц",
+    "price": 27790,
+    "stock": 14,
+    "active": 1
+  },
+  {
+    "pid": "GS-0227",
+    "category": "ram",
+    "title": "Patriot Viper Venom 32 ГБ (2 × 16 ГБ) DDR5-6400 CL32",
+    "specs": "DDR5-6400 · 2 × 16 ГБ · CL32",
+    "price": 35990,
+    "stock": 5,
+    "active": 1
+  },
+  {
+    "pid": "GS-0228",
+    "category": "ssd",
+    "title": "Lexar NM790 2 ТБ",
+    "specs": "2 ТБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 14490,
+    "stock": 4,
+    "active": 1
+  },
+  {
+    "pid": "GS-0229",
+    "category": "board",
+    "title": "MSI MPG B550 GAMING PLUS",
+    "specs": "AM4 · DDR4 · ATX",
+    "price": 15290,
+    "stock": 4,
+    "active": 1
+  },
+  {
+    "pid": "GS-0230",
+    "category": "psu",
+    "title": "Corsair RM750 750 Вт",
+    "specs": "750 Вт · 80+ Gold · ATX",
+    "price": 10390,
+    "stock": 16,
+    "active": 1
+  },
+  {
+    "pid": "GS-0231",
+    "category": "case",
+    "title": "Fractal Design North XL",
+    "specs": "ATX Full Tower · Видеокарта до 380 мм",
+    "price": 17090,
+    "stock": 5,
+    "active": 1
+  },
+  {
+    "pid": "GS-0232",
+    "category": "cooler",
+    "title": "be quiet! Dark Rock Pro 5",
+    "specs": "Воздушное · 168 мм · 1300 - 2000 об/мин",
+    "price": 7590,
+    "stock": 20,
+    "active": 1
+  },
+  {
+    "pid": "GS-0233",
+    "category": "gpu",
+    "title": "XFX Swift Radeon RX 9070 XT 16 ГБ",
+    "specs": "16 ГБ GDDR6 · PCIe x16 · 325 мм",
+    "price": 79690,
+    "stock": 7,
+    "active": 1
+  },
+  {
+    "pid": "GS-0234",
+    "category": "cpu",
+    "title": "AMD Ryzen 5 7600X3D",
+    "specs": "AM5 · 6 ядер · 4.7 ГГц",
+    "price": 35390,
+    "stock": 21,
+    "active": 1
+  },
+  {
+    "pid": "GS-0235",
+    "category": "ram",
+    "title": "G.Skill Trident Z5 RGB 32 ГБ (2 × 16 ГБ) DDR5-6000 CL36",
+    "specs": "DDR5-6000 · 2 × 16 ГБ · CL36",
+    "price": 42090,
+    "stock": 8,
+    "active": 1
+  },
+  {
+    "pid": "GS-0236",
+    "category": "ssd",
+    "title": "Leven JS600 128 ГБ",
+    "specs": "128 ГБ · 2,5 дюйма",
+    "price": 1290,
+    "stock": 17,
+    "active": 1
+  },
+  {
+    "pid": "GS-0237",
+    "category": "board",
+    "title": "Gigabyte X870 AORUS ELITE WIFI7 ICE",
+    "specs": "AM5 · DDR5 · ATX",
+    "price": 28790,
+    "stock": 18,
+    "active": 1
+  },
+  {
+    "pid": "GS-0238",
+    "category": "psu",
+    "title": "be quiet! Pure Power 12 M 850 Вт",
+    "specs": "850 Вт · 80+ Gold · ATX",
+    "price": 9490,
+    "stock": 21,
+    "active": 1
+  },
+  {
+    "pid": "GS-0239",
+    "category": "case",
+    "title": "HYTE Y70 Touch",
+    "specs": "ATX Mid Tower · Видеокарта до 390 мм",
+    "price": 34190,
+    "stock": 24,
+    "active": 1
+  },
+  {
+    "pid": "GS-0240",
+    "category": "cooler",
+    "title": "Thermalright Assassin X Refined SE ARGB",
+    "specs": "Воздушное · 148 мм · 1550 об/мин",
+    "price": 1790,
+    "stock": 3,
+    "active": 1
+  },
+  {
+    "pid": "GS-0241",
+    "category": "gpu",
+    "title": "Sapphire NITRO+ Radeon RX 9070 XT 16 ГБ",
+    "specs": "16 ГБ GDDR6 · PCIe x16 · 331 мм",
+    "price": 92390,
+    "stock": 26,
+    "active": 1
+  },
+  {
+    "pid": "GS-0242",
+    "category": "cpu",
+    "title": "AMD Ryzen 9 5950X",
+    "specs": "AM4 · 16 ядер · 4.9 ГГц",
+    "price": 39990,
+    "stock": 23,
+    "active": 1
+  },
+  {
+    "pid": "GS-0243",
+    "category": "ram",
+    "title": "Kingston FURY Beast 32 ГБ (2 × 16 ГБ) DDR5-5200 CL40",
+    "specs": "DDR5-5200 · 2 × 16 ГБ · CL40",
+    "price": 41390,
+    "stock": 22,
+    "active": 1
+  },
+  {
+    "pid": "GS-0244",
+    "category": "ssd",
+    "title": "Crucial T700 2 ТБ",
+    "specs": "2 ТБ · M.2-2280 · M.2 PCIe 5 X4",
+    "price": 25590,
+    "stock": 4,
+    "active": 1
+  },
+  {
+    "pid": "GS-0245",
+    "category": "board",
+    "title": "ASUS ROG STRIX X870-A GAMING WIFI",
+    "specs": "AM5 · DDR5 · ATX",
+    "price": 28790,
+    "stock": 8,
+    "active": 1
+  },
+  {
+    "pid": "GS-0246",
+    "category": "psu",
+    "title": "Corsair RM750x (2021) 750 Вт",
+    "specs": "750 Вт · 80+ Gold · ATX",
+    "price": 10390,
+    "stock": 26,
+    "active": 1
+  },
+  {
+    "pid": "GS-0247",
+    "category": "case",
+    "title": "Lian Li O11 Dynamic EVO XL",
+    "specs": "ATX Full Tower · Видеокарта до 460 мм",
+    "price": 21990,
+    "stock": 21,
+    "active": 1
+  },
+  {
+    "pid": "GS-0248",
+    "category": "cooler",
+    "title": "DeepCool AK400 DIGITAL",
+    "specs": "Воздушное · 156 мм · 500 - 1850 об/мин",
+    "price": 4590,
+    "stock": 3,
+    "active": 1
+  },
+  {
+    "pid": "GS-0249",
+    "category": "gpu",
+    "title": "ASRock Challenger OC Arc B580 12 ГБ",
+    "specs": "12 ГБ GDDR6 · PCIe x16 · 249 мм",
+    "price": 29790,
+    "stock": 4,
+    "active": 1
+  },
+  {
+    "pid": "GS-0250",
+    "category": "cpu",
+    "title": "AMD Ryzen 7 5700G",
+    "specs": "AM4 · 8 ядер · 4.6 ГГц",
+    "price": 24590,
+    "stock": 28,
+    "active": 1
+  },
+  {
+    "pid": "GS-0251",
+    "category": "ram",
+    "title": "Kingston FURY Beast RGB 64 ГБ (2 × 32 ГБ) DDR5-6400 CL32",
+    "specs": "DDR5-6400 · 2 × 32 ГБ · CL32",
+    "price": 10490,
+    "stock": 9,
+    "active": 1
+  },
+  {
+    "pid": "GS-0252",
+    "category": "ssd",
+    "title": "Corsair MP600 PRO NH 8 ТБ",
+    "specs": "8 ТБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 93090,
+    "stock": 15,
+    "active": 1
+  },
+  {
+    "pid": "GS-0253",
+    "category": "board",
+    "title": "Gigabyte TRX40 DESIGNARE",
+    "specs": "sTRX4 · DDR4 · XL ATX",
+    "price": 17990,
+    "stock": 15,
+    "active": 1
+  },
+  {
+    "pid": "GS-0254",
+    "category": "psu",
+    "title": "Corsair CX750M (2021) 750 Вт",
+    "specs": "750 Вт · 80+ Bronze · ATX",
+    "price": 8490,
+    "stock": 27,
+    "active": 1
+  },
+  {
+    "pid": "GS-0255",
+    "category": "case",
+    "title": "SAMA ARGB-Q5",
+    "specs": "MicroATX Mini Tower · Видеокарта до 345 мм",
+    "price": 5090,
+    "stock": 8,
+    "active": 1
+  },
+  {
+    "pid": "GS-0256",
+    "category": "cooler",
+    "title": "Noctua NH-L9A-AM5 CHROMAX.BLACK",
+    "specs": "Воздушное · 37 мм · 600 - 2500 об/мин",
+    "price": 5190,
+    "stock": 27,
+    "active": 1
+  },
+  {
+    "pid": "GS-0257",
+    "category": "gpu",
+    "title": "PowerColor Hellhound OC Radeon RX 9070 XT 16 ГБ",
+    "specs": "16 ГБ GDDR6 · PCIe x16 · 327 мм",
+    "price": 73990,
+    "stock": 24,
+    "active": 1
+  },
+  {
+    "pid": "GS-0258",
+    "category": "cpu",
+    "title": "Intel Core i5-14400F",
+    "specs": "LGA1700 · 10 ядер · 4.7 ГГц",
+    "price": 22890,
+    "stock": 11,
+    "active": 1
+  },
+  {
+    "pid": "GS-0259",
+    "category": "ram",
+    "title": "Patriot Viper Venom 16 ГБ (2 × 8 ГБ) DDR5-5600 CL40",
+    "specs": "DDR5-5600 · 2 × 8 ГБ · CL40",
+    "price": 22590,
+    "stock": 14,
+    "active": 1
+  },
+  {
+    "pid": "GS-0260",
+    "category": "ssd",
+    "title": "TEAMGROUP T-Force Vulcan Z 1 ТБ",
+    "specs": "1 ТБ · 2,5 дюйма",
+    "price": 5190,
+    "stock": 26,
+    "active": 1
+  },
+  {
+    "pid": "GS-0261",
+    "category": "board",
+    "title": "ASRock B650M Pro RS",
+    "specs": "AM5 · DDR5 · microATX",
+    "price": 10290,
+    "stock": 21,
+    "active": 1
+  },
+  {
+    "pid": "GS-0262",
+    "category": "psu",
+    "title": "Corsair CX (2023) 750 Вт",
+    "specs": "750 Вт · 80+ Bronze · ATX",
+    "price": 7590,
+    "stock": 28,
+    "active": 1
+  },
+  {
+    "pid": "GS-0263",
+    "category": "case",
+    "title": "Fractal Design Terra",
+    "specs": "Mini ITX Desktop · Видеокарта до 322 мм",
+    "price": 17090,
+    "stock": 8,
+    "active": 1
+  },
+  {
+    "pid": "GS-0264",
+    "category": "cooler",
+    "title": "ASUS ROG Ryujin III ARGB 360 мм",
+    "specs": "Жидкостное · 360 мм · 600 - 2200 об/мин",
+    "price": 32290,
+    "stock": 27,
+    "active": 1
+  },
+  {
+    "pid": "GS-0265",
+    "category": "gpu",
+    "title": "MSI SHADOW 2X OC GeForce RTX 5050 8 ГБ",
+    "specs": "8 ГБ GDDR6 · PCIe x16 · 197 мм",
+    "price": 29790,
+    "stock": 8,
+    "active": 1
+  },
+  {
+    "pid": "GS-0266",
+    "category": "cpu",
+    "title": "AMD Ryzen 5 8500G",
+    "specs": "AM5 · 6 ядер · 5 ГГц",
+    "price": 15390,
+    "stock": 8,
+    "active": 1
+  },
+  {
+    "pid": "GS-0267",
+    "category": "ram",
+    "title": "G.Skill Trident Z5 RGB 32 ГБ (2 × 16 ГБ) DDR5-6400 CL32",
+    "specs": "DDR5-6400 · 2 × 16 ГБ · CL32",
+    "price": 38990,
+    "stock": 4,
+    "active": 1
+  },
+  {
+    "pid": "GS-0268",
+    "category": "ssd",
+    "title": "Western Digital Green SN350 1 ТБ",
+    "specs": "1 ТБ · M.2-2280 · M.2 PCIe 3 X4",
+    "price": 6390,
+    "stock": 19,
+    "active": 1
+  },
+  {
+    "pid": "GS-0269",
+    "category": "board",
+    "title": "Gigabyte B650 GAMING X AX V2",
+    "specs": "AM5 · DDR5 · ATX",
+    "price": 20590,
+    "stock": 17,
+    "active": 1
+  },
+  {
+    "pid": "GS-0270",
+    "category": "psu",
+    "title": "Thermaltake Toughpower GF A3 Snow 850 Вт",
+    "specs": "850 Вт · 80+ Gold · ATX",
+    "price": 11390,
+    "stock": 5,
+    "active": 1
+  },
+  {
+    "pid": "GS-0271",
+    "category": "case",
+    "title": "Fractal Design Meshify C",
+    "specs": "ATX Mid Tower · Видеокарта до 315 мм",
+    "price": 9490,
+    "stock": 13,
+    "active": 1
+  },
+  {
+    "pid": "GS-0272",
+    "category": "cooler",
+    "title": "Thermalright Assassin King SE ARGB",
+    "specs": "Воздушное · 148 мм · 1550 об/мин",
+    "price": 1890,
+    "stock": 19,
+    "active": 1
+  },
+  {
+    "pid": "GS-0273",
+    "category": "gpu",
+    "title": "ASUS DUAL OC GeForce RTX 5060 8 ГБ",
+    "specs": "8 ГБ GDDR7 · PCIe x16 · 228 мм",
+    "price": 30790,
+    "stock": 6,
+    "active": 1
+  },
+  {
+    "pid": "GS-0274",
+    "category": "cpu",
+    "title": "AMD Ryzen 7 3700X",
+    "specs": "AM4 · 8 ядер · 4.4 ГГц",
+    "price": 28690,
+    "stock": 21,
+    "active": 1
+  },
+  {
+    "pid": "GS-0275",
+    "category": "ram",
+    "title": "Corsair Vengeance LPX 16 ГБ (1 × 16 ГБ) DDR4-2400 CL14",
+    "specs": "DDR4-2400 · 1 × 16 ГБ · CL14",
+    "price": 13590,
+    "stock": 19,
+    "active": 1
+  },
+  {
+    "pid": "GS-0276",
+    "category": "ssd",
+    "title": "Patriot P300 512 ГБ",
+    "specs": "512 ГБ · M.2-2280 · M.2 PCIe 3 X4",
+    "price": 3490,
+    "stock": 19,
+    "active": 1
+  },
+  {
+    "pid": "GS-0277",
+    "category": "board",
+    "title": "ASUS ROG STRIX B850-I GAMING WIFI",
+    "specs": "AM5 · DDR5 · Mini-ITX",
+    "price": 32890,
+    "stock": 19,
+    "active": 1
+  },
+  {
+    "pid": "GS-0278",
+    "category": "psu",
+    "title": "Corsair SF1000L 1000 Вт",
+    "specs": "1000 Вт · 80+ Gold · SFX",
+    "price": 14890,
+    "stock": 10,
+    "active": 1
+  },
+  {
+    "pid": "GS-0279",
+    "category": "case",
+    "title": "NZXT H5 Flow RGB",
+    "specs": "ATX Mid Tower · Видеокарта до 365 мм",
+    "price": 9490,
+    "stock": 14,
+    "active": 1
+  },
+  {
+    "pid": "GS-0280",
+    "category": "cooler",
+    "title": "Noctua NH-L9i-17xx chromax.black",
+    "specs": "Воздушное · 37 мм · 600 - 2500 об/мин",
+    "price": 5190,
+    "stock": 18,
+    "active": 1
+  },
+  {
+    "pid": "GS-0281",
+    "category": "gpu",
+    "title": "MSI SHADOW 3X OC GeForce RTX 5070 Ti 16 ГБ",
+    "specs": "16 ГБ GDDR7 · PCIe x16 · 303 мм",
+    "price": 85290,
+    "stock": 13,
+    "active": 1
+  },
+  {
+    "pid": "GS-0282",
+    "category": "cpu",
+    "title": "AMD Ryzen 9 9950X",
+    "specs": "AM5 · 16 ядер · 5.7 ГГц",
+    "price": 53790,
+    "stock": 17,
+    "active": 1
+  },
+  {
+    "pid": "GS-0283",
+    "category": "ram",
+    "title": "Corsair Dominator Titanium 32 ГБ (2 × 16 ГБ) DDR5-6000 CL30",
+    "specs": "DDR5-6000 · 2 × 16 ГБ · CL30",
+    "price": 60990,
+    "stock": 22,
+    "active": 1
+  },
+  {
+    "pid": "GS-0284",
+    "category": "ssd",
+    "title": "Kingston KC3000 1.024 ТБ",
+    "specs": "1.024 ТБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 9490,
+    "stock": 11,
+    "active": 1
+  },
+  {
+    "pid": "GS-0285",
+    "category": "board",
+    "title": "ASUS B760M-AYW WIFI D4 II",
+    "specs": "LGA1700 · DDR4 · microATX",
+    "price": 10290,
+    "stock": 17,
+    "active": 1
+  },
+  {
+    "pid": "GS-0286",
+    "category": "psu",
+    "title": "MSI A1000G PCIE5 1000 Вт",
+    "specs": "1000 Вт · 80+ Gold · ATX",
+    "price": 14990,
+    "stock": 18,
+    "active": 1
+  },
+  {
+    "pid": "GS-0287",
+    "category": "gpu",
+    "title": "Gigabyte AORUS MASTER GeForce RTX 5090 32 ГБ",
+    "specs": "32 ГБ GDDR7 · PCIe x16 · 360 мм",
+    "price": 537690,
+    "stock": 3,
+    "active": 1
+  },
+  {
+    "pid": "GS-0288",
+    "category": "cpu",
+    "title": "AMD Ryzen 5 5600G",
+    "specs": "AM4 · 6 ядер · 4.4 ГГц",
+    "price": 19990,
+    "stock": 13,
+    "active": 1
+  },
+  {
+    "pid": "GS-0289",
+    "category": "ssd",
+    "title": "Crucial P5 Plus 2 ТБ",
+    "specs": "2 ТБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 16890,
+    "stock": 21,
+    "active": 1
+  },
+  {
+    "pid": "GS-0290",
+    "category": "board",
+    "title": "ASUS ROG STRIX B850-F GAMING WIFI",
+    "specs": "AM5 · DDR5 · ATX",
+    "price": 27690,
+    "stock": 16,
+    "active": 1
+  },
+  {
+    "pid": "GS-0291",
+    "category": "gpu",
+    "title": "ASRock Challenger Radeon RX 9070 16 ГБ",
+    "specs": "16 ГБ GDDR6 · PCIe x16 · 290 мм",
+    "price": 65790,
+    "stock": 27,
+    "active": 1
+  },
+  {
+    "pid": "GS-0292",
+    "category": "cpu",
+    "title": "AMD Ryzen 7 5700X3D",
+    "specs": "AM4 · 8 ядер · 4.1 ГГц",
+    "price": 21990,
+    "stock": 17,
+    "active": 1
+  },
+  {
+    "pid": "GS-0293",
+    "category": "ssd",
+    "title": "Western Digital Blue SN570 500 ГБ",
+    "specs": "500 ГБ · M.2-2280 · M.2 PCIe 3 X4",
+    "price": 4190,
+    "stock": 23,
+    "active": 1
+  },
+  {
+    "pid": "GS-0294",
+    "category": "board",
+    "title": "MSI B550-A PRO",
+    "specs": "AM4 · DDR4 · ATX",
+    "price": 12090,
+    "stock": 8,
+    "active": 1
+  },
+  {
+    "pid": "GS-0295",
+    "category": "cpu",
+    "title": "Intel Core i9-12900K",
+    "specs": "LGA1700 · 16 ядер · 5.2 ГГц",
+    "price": 41890,
+    "stock": 11,
+    "active": 1
+  },
+  {
+    "pid": "GS-0296",
+    "category": "ssd",
+    "title": "VisionTek QLC 8 ТБ",
+    "specs": "8 ТБ · M.2-2280 · M.2 PCIe 3 X4",
+    "price": 142490,
+    "stock": 14,
+    "active": 1
+  },
+  {
+    "pid": "GS-0297",
+    "category": "board",
+    "title": "ASUS TUF GAMING B650E-PLUS WIFI",
+    "specs": "AM5 · DDR5 · ATX",
+    "price": 17490,
+    "stock": 18,
+    "active": 1
+  },
+  {
+    "pid": "GS-0298",
+    "category": "cpu",
+    "title": "Intel Core i5-14600KF",
+    "specs": "LGA1700 · 14 ядер · 5.3 ГГц",
+    "price": 25190,
+    "stock": 6,
+    "active": 1
+  },
+  {
+    "pid": "GS-0299",
+    "category": "ssd",
+    "title": "Acer Predator GM7000 1 ТБ",
+    "specs": "1 ТБ · M.2-2280 · M.2 PCIe 4 X4",
+    "price": 8090,
+    "stock": 28,
+    "active": 1
+  },
+  {
+    "pid": "GS-0300",
+    "category": "board",
+    "title": "MSI PRO Z790-A MAX WIFI",
+    "specs": "LGA1700 · DDR5 · ATX",
+    "price": 26690,
+    "stock": 25,
+    "active": 1
   }
 ]

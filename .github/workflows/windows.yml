@@ -3,7 +3,31 @@ on: [push, pull_request, workflow_dispatch]
 permissions:
   contents: read
 jobs:
+  storefront:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: g++ -std=c++17 -O1 -pthread -Ithird_party src/*.cpp -o Greenstore -lsqlite3 -lcrypto
+      - run: npm install --prefix "$RUNNER_TEMP/qa" playwright-core@1.58.2
+      - name: Check shopping flows in Chrome
+        run: |
+          ./Greenstore > "$RUNNER_TEMP/shop.log" 2>&1 &
+          server=$!
+          trap 'kill "$server" || true' EXIT
+          curl --retry 20 --retry-connrefused --retry-delay 1 -fsS http://127.0.0.1:8000/api/catalog -o /dev/null
+          NODE_PATH="$RUNNER_TEMP/qa/node_modules" node .github/scripts/test-shop.cjs
+  photos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: node .github/scripts/cache-photos.mjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: catalog-photos
+          path: photo-pack/
+          retention-days: 1
   build:
+    needs: photos
     runs-on: windows-2022
     strategy:
       fail-fast: false
@@ -31,11 +55,15 @@ jobs:
               try { $catalog = Invoke-RestMethod 'http://127.0.0.1:8000/api/catalog'; break }
               catch { Start-Sleep -Milliseconds 500 }
             }
-            if ($catalog.products.Count -ne 32) { throw 'Expected 32 products' }
+            if ($catalog.products.Count -ne 300) { throw 'Expected 300 products' }
           } finally { if (!$process.HasExited) { Stop-Process -Id $process.Id } }
           New-Item -ItemType Directory package
           Copy-Item $exe, 'static', 'catalog.json', 'README.md', 'run.cmd', 'admin.cmd' package -Recurse
           Copy-Item third_party/*license.txt package
+      - uses: actions/download-artifact@v4
+        with:
+          name: catalog-photos
+          path: package/static
       - name: Check Access creation, reopening and checkout
         shell: pwsh
         run: ./.github/scripts/test-access.ps1 -Platform ${{ matrix.platform }}

@@ -1,0 +1,48 @@
+const { chromium } = require("playwright-core");
+const { execFileSync } = require("node:child_process");
+const assert = require("node:assert/strict");
+const catalog = require("../../catalog.json");
+const metadata = require("../../static/details.json");
+const base = "http://127.0.0.1:8000";
+(async () => {
+  const browser = await chromium.launch({executablePath: process.env.CHROME_BIN || "/usr/bin/google-chrome", args: ["--no-sandbox"]});
+  try {
+    const page = await browser.newPage();
+    const errors = [];
+    page.on("pageerror", e => errors.push(e.message));
+    await page.route("https://**", route => route.abort());
+    await page.goto(base + "/#products");
+    await page.locator('[data-cat="cpu"]').click();
+    await page.locator("#filterbox summary").click();
+    await page.locator("#filters [name=brand]").selectOption("AMD");
+    await page.locator("#filters button").first().click();
+    await page.waitForFunction(() => document.querySelectorAll(".grid .card").length > 0 && [...document.querySelectorAll(".grid .card")].every(x=>x.textContent.includes("AMD")));
+    const registration = await page.context().request.post(base+"/api/register", {headers: {"X-Greenstore":"1"},data:{name:"Тест",email:"test@example.invalid",password:"browser-test-1234"}});
+    assert.equal(registration.status(), 201);
+    execFileSync("./Greenstore",["admin","test@example.invalid"]);
+    await page.reload();
+    await page.goto(base+"/#item/GS-0001");
+    await page.locator("#review-form [name=stars]").selectOption("5");
+    await page.locator("#review-form [name=text]").fill("Проверка из браузера");
+    await page.locator("#review-form button").click();
+    await page.getByText("Отзыв сохранён").waitFor();
+    assert.equal(await page.locator("#reviews article").count(),1);
+    await page.locator('.shopmenu a[href="#builder"]').click();
+    const board = compatible => catalog.find(p=>p.category==="board" && p.stock && (metadata[p.pid].fit.socket==="AM5")===compatible).pid;
+    await page.locator("[data-slot=cpu]").selectOption("GS-0002");
+    await page.locator("[data-slot=board]").selectOption(board(false));
+    assert(await page.locator("[data-addbuild]").isDisabled());
+    await page.locator("[data-slot=board]").selectOption(board(true));
+    await page.reload();
+    await page.locator("[data-addbuild]").click();
+    await page.waitForURL("**/#cart");await page.locator("[data-del]").first().waitFor();
+    assert.equal(await page.locator("[data-del]").count(), 2);
+    await page.goto(base+"/#admin/settings");
+    await page.locator("#contact-settings input").fill("shop@example.invalid");
+    await page.locator("#contact-settings button").click();
+    await page.getByText("Адрес сохранён").waitFor();
+    await page.locator('.shopmenu a[href="#contact"]').click();
+    await page.locator('a[href="mailto:shop@example.invalid"]').waitFor();
+    assert.deepEqual(errors,[]);
+  } finally { await browser.close(); }
+})().catch(err=>{console.error(err);process.exitCode=1;});

@@ -8,3 +8,4 @@ data/*
 !data/.gitkeep
 *.laccdb
 .env
+mail/smtp.conf

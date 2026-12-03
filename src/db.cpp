@@ -35,7 +35,9 @@ const std::vector<std::pair<std::string,std::vector<std::string>>>& tables() {
         {"products",{"pid","category","title","specs","price","stock","active"}},
         {"purchases",{"oid","uid","request_key","created_at","recipient","phone","address","order_status"}},
         {"purchase_items",{"oid","pid","item_name","unit_price","quantity"}},
-        {"sessions",{"token_hash","uid","expires_at"}}};
+        {"sessions",{"token_hash","uid","expires_at"}},
+        {"reviews",{"pid","uid","stars","review_text","review_date"}},
+        {"shop_settings",{"setting_key","setting_value"}}};
     return all;
 }
 static std::string join(const std::vector<std::string>& v, const std::string& delimiter) {
@@ -160,7 +162,7 @@ struct Database::Impl {
             auto name=utf8(label);std::transform(name.begin(),name.end(),name.begin(),[](unsigned char c){return char(std::tolower(c));});
             names.push_back(name);
         }
-        static const std::set<std::string> numeric={"price","stock","active","unit_price","quantity"};
+        static const std::set<std::string> numeric={"price","stock","active","unit_price","quantity","stars","votes","points"};
         while(true){
             auto r=SQLFetch(st);if(r==SQL_NO_DATA)break;check(r,SQL_HANDLE_STMT,st);
             Json row=Json::object();
@@ -318,18 +320,46 @@ static void schema(Database& db){
     db.exec("CREATE TABLE purchase_items (oid "+type(36)+" NOT NULL,pid "+type(36)+" NOT NULL,item_name "+type(160)+" NOT NULL,unit_price "+i+" NOT NULL,quantity "+i+" NOT NULL,CONSTRAINT pk_items PRIMARY KEY(oid,pid),CONSTRAINT fk_purchase FOREIGN KEY(oid) REFERENCES purchases(oid),CONSTRAINT fk_product FOREIGN KEY(pid) REFERENCES products(pid))");
     db.exec("CREATE TABLE sessions (token_hash "+type(64)+" PRIMARY KEY,uid "+type(36)+" NOT NULL,expires_at "+type(32)+" NOT NULL,CONSTRAINT fk_session_user FOREIGN KEY(uid) REFERENCES customers(uid))");
 }
+static void extendSchema(Database& db) {
+    auto text = [&](int size) {
+        return std::string(db.engine == "access" ? "TEXT(" : "VARCHAR(") + std::to_string(size) + ")";
+    };
+    if (!db.hasTable("reviews")) {
+        db.exec("CREATE TABLE reviews (pid " + text(36) + " NOT NULL,uid " + text(36) +
+                " NOT NULL,stars INTEGER NOT NULL,review_text " + text(250) +
+                " NOT NULL,review_date " + text(32) +
+                " NOT NULL,CONSTRAINT pk_reviews PRIMARY KEY(pid,uid),"
+                "CONSTRAINT fk_review_product FOREIGN KEY(pid) REFERENCES products(pid),"
+                "CONSTRAINT fk_review_customer FOREIGN KEY(uid) REFERENCES customers(uid))");
+    }
+    if (!db.hasTable("shop_settings")) {
+        db.exec("CREATE TABLE shop_settings (setting_key " + text(40) +
+                " PRIMARY KEY,setting_value " + text(180) + " NOT NULL)");
+    }
+}
 void initialize(){
 #ifdef _WIN32
     fs::create_directories(dataDir());
     auto path=dataDir()/"Greenstore.accdb";
     if(defaultEngine()=="access"&&!fs::exists(path))createAccess(path);
 #endif
-    Database db(defaultEngine(),true);size_t found=0;
-    for(auto& t:tables())found+=db.hasTable(t.first);
-    if(found!=0 && found!=tables().size())throw std::runtime_error("Неполная схема базы Greenstore.");
-    if(!found){
-        std::ifstream input("catalog.json");Json catalog;input>>catalog;
-        schema(db);for(auto& item:catalog)db.insert("products",item);
+    Database db(defaultEngine(), true);
+    if (!db.hasTable("products")) schema(db);
+    for (const auto* name : {"customers","purchases","purchase_items","sessions"}) {
+        if (!db.hasTable(name))
+            throw std::runtime_error(std::string("В базе отсутствует обязательная таблица: ") + name);
+    }
+    extendSchema(db);
+    if (db.one("SELECT setting_value FROM shop_settings WHERE setting_key=?", {"seed_300"}).is_null()) {
+        std::ifstream input("catalog.json");
+        Json catalog;
+        input >> catalog;
+        std::set<std::string> existing;
+        for (const auto& row : db.query("SELECT pid FROM products")) existing.insert(row.at("pid"));
+        for (const auto& item : catalog) {
+            if (existing.insert(item.at("pid")).second) db.insert("products", item);
+        }
+        db.insert("shop_settings", {{"setting_key","seed_300"},{"setting_value","1"}});
     }
     db.commit();
 }
@@ -339,8 +369,9 @@ void migrate(const std::string& from){
     if(!target.query("SELECT table_name FROM information_schema.tables WHERE table_schema=current_schema()").empty())
         throw std::runtime_error("Целевая схема PostgreSQL должна быть пустой.");
     schema(target);
+    extendSchema(target);
     for(auto& [name,fields]:tables()){
-        if(name=="sessions")continue;
+        if(name=="sessions" || ((name=="reviews" || name=="shop_settings") && !old.hasTable(name)))continue;
         auto sql="SELECT "+join(fields,",")+" FROM "+name;
         auto source=old.query(sql);
         for(auto& row:source)target.insert(name,row);

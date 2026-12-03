@@ -5,6 +5,8 @@
 #include <algorithm>
 #include <chrono>
 #include <ctime>
+#include <cstdio>
+#include <csignal>
 #include <deque>
 #include <fstream>
 #include <iomanip>
@@ -162,8 +164,112 @@ Json editProduct(Database& db,const std::string& id,const Json& j){
     require(db.exec("UPDATE products SET "+set+" WHERE pid=?"+where,args)==1,409,"Товар изменился. Откройте его заново.");
     return {{"ok",true}};
 }
+std::string contactEmail(Database& db) {
+    auto row = db.one("SELECT setting_value FROM shop_settings WHERE setting_key=?", {"feedback_email"});
+    return row.is_null() ? "" : row.at("setting_value").get<std::string>();
+}
+bool mailAddress(const std::string& value) {
+    // Limit envelope addresses to a single mailbox and shell-safe ASCII.
+    static const std::regex pattern(R"(^[A-Za-z0-9][A-Za-z0-9_.+-]*@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)+$)");
+    return value.size() <= 180 && std::regex_match(value, pattern);
+}
+bool directMail() {
+    return mailAddress(setting("GREENSTORE_MAIL_FROM")) && fs::is_regular_file("mail/smtp.conf");
+}
+std::string mimeBody(const std::string& input) {
+    static const std::string alphabet = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/";
+    std::string output;
+    unsigned column = 0;
+    for (size_t i = 0; i < input.size(); i += 3) {
+        unsigned n = static_cast<unsigned char>(input[i]) << 16;
+        if (i+1 < input.size()) n |= static_cast<unsigned char>(input[i+1]) << 8;
+        if (i+2 < input.size()) n |= static_cast<unsigned char>(input[i+2]);
+        output += alphabet[(n >> 18) & 63];
+        output += alphabet[(n >> 12) & 63];
+        output += i+1 < input.size() ? alphabet[(n >> 6) & 63] : '=';
+        output += i+2 < input.size() ? alphabet[n & 63] : '=';
+        if ((column += 4) == 76) { output += "\r\n"; column = 0; }
+    }
+    return output + "\r\n";
+}
+void sendFeedback(const Request& req, const Json& data) {
+    require(directMail(), 503, "Отправка с сайта пока не настроена. Напишите на почту магазина.");
+    std::string recipient;
+    { Database db; recipient = contactEmail(db); }
+    require(mailAddress(recipient), 503, "Укажите адрес магазина в панели администратора.");
+    const auto sender = setting("GREENSTORE_MAIL_FROM");
+    const auto reply = field(data, "email", 3, 180);
+    const auto subject = field(data, "subject", 1, 120);
+    const auto body = field(data, "message", 1, 1800);
+    require(mailAddress(reply), 422, "Проверьте адрес для ответа.");
+    {
+        static std::mutex guard;
+        static std::map<std::string,std::chrono::steady_clock::time_point> recent;
+        std::lock_guard<std::mutex> lock(guard);
+        auto now = std::chrono::steady_clock::now();
+        for (auto it=recent.begin(); it!=recent.end(); ) {
+            if (now-it->second >= std::chrono::seconds(60)) it=recent.erase(it); else ++it;
+        }
+        require(recent.emplace(req.remote_addr, now).second, 429, "Следующее письмо можно отправить через минуту.");
+    }
+    // Only validated envelope addresses enter the command. The message travels on stdin.
+    std::string args = " --disable --config mail/smtp.conf --silent --proto =smtp,smtps --ssl-reqd"
+                       " --connect-timeout 6 --max-time 20 --upload-file - --mail-from " + sender + " --mail-rcpt " + recipient;
+#ifdef _WIN32
+    FILE* pipe = _popen(("%SystemRoot%\\System32\\curl.exe" + args).c_str(), "wb");
+#else
+    FILE* pipe = popen(("curl" + args).c_str(), "w");
+#endif
+    require(pipe != nullptr, 503, "Не удалось запустить почтовый транспорт.");
+    const std::string message = "From: " + sender + "\r\nTo: " + recipient + "\r\nReply-To: " + reply +
+        "\r\nSubject: Greenstore feedback\r\nMIME-Version: 1.0\r\nContent-Type: text/plain; charset=UTF-8"
+        "\r\nContent-Transfer-Encoding: base64\r\n\r\n" + mimeBody(subject + "\r\n\r\n" + body);
+    bool wrote = std::fwrite(message.data(), 1, message.size(), pipe) == message.size();
+#ifdef _WIN32
+    int status = _pclose(pipe);
+#else
+    int status = pclose(pipe);
+#endif
+    require(wrote && status == 0, 502, "Почтовый сервер не подтвердил приём письма. Можно написать на адрес магазина напрямую.");
+}
+Json saveContact(Database& db, const Json& data) {
+    auto address = field(data, "email", 0, 180);
+    require(address.empty() || mailAddress(address), 422, "Проверьте адрес почты.");
+    db.exec("DELETE FROM shop_settings WHERE setting_key=?", {"feedback_email"});
+    if (!address.empty())
+        db.insert("shop_settings", {{"setting_key","feedback_email"},{"setting_value",address}});
+    return {{"email",address}};
+}
+Json reviews(Database& db, const Request& req, const Json& data) {
+    std::string pid = req.path.substr(std::string("/api/reviews/").size());
+    require(!db.one("SELECT pid FROM products WHERE pid=? AND active=1", {pid}).is_null(), 404, "Товар не найден.");
+    if (req.method == "POST") {
+        auto uid = user(db, req).at("uid");
+        int stars = number(data, "stars", 1, 5);
+        auto body = field(data, "text", 1, 250);
+        auto date = stamp();
+        auto prior = db.one("SELECT uid FROM reviews WHERE pid=? AND uid=?", {pid,uid});
+        if (prior.is_null()) {
+            db.insert("reviews", {{"pid",pid},{"uid",uid},{"stars",stars},{"review_text",body},{"review_date",date}});
+        } else {
+            db.exec("UPDATE reviews SET stars=?,review_text=?,review_date=? WHERE pid=? AND uid=?",
+                    {stars,body,date,pid,uid});
+        }
+        return {{"ok",true}};
+    }
+    require(req.method == "GET", 405, "Метод не поддерживается.");
+    auto list = db.query("SELECT c.display_name,r.stars,r.review_text,r.review_date,r.uid FROM reviews AS r "
+                    "INNER JOIN customers AS c ON r.uid=c.uid WHERE r.pid=? ORDER BY r.review_date DESC", {pid});
+    auto viewer = user(db, req, true);
+    for (auto& row : list) {
+        row["mine"] = !viewer.is_null() && viewer["uid"] == row["uid"];
+        row.erase("uid");
+    }
+    return list;
+}
 Json adminRoute(Database& db,const Request& r,Response& res,const Json& j){
     auto actor=user(db,r,false,true);
+    if(r.path=="/api/admin/contact" && r.method=="PUT") return saveContact(db,j);
     if(r.path=="/api/admin"&&r.method=="GET")return {{"products",db.query("SELECT * FROM products ORDER BY pid")},{"users",db.query("SELECT uid,email,display_name,user_role FROM customers ORDER BY email")},{"orders",orders(db)},{"statuses",statuses}};
     if(r.path=="/api/admin/products"&&r.method=="POST"){
         auto row=product(j);row["pid"]=uuid();db.insert("products",row);res.status=201;return {{"pid",row["pid"]}};
@@ -186,8 +292,11 @@ Json adminRoute(Database& db,const Request& r,Response& res,const Json& j){
 }
 Json dispatch(Database& db,const Request& r,Response& res,const Json& j){
     if(r.path.rfind("/api/admin",0)==0)return adminRoute(db,r,res,j);
+    if(r.path.rfind("/api/reviews/",0)==0) return reviews(db,r,j);
     if(r.method=="GET"){
-        if(r.path=="/api/catalog")return {{"categories",categories},{"products",db.query("SELECT * FROM products WHERE active=1 ORDER BY pid")}};
+        if(r.path=="/api/catalog")return {{"categories",categories},{"products",db.query("SELECT * FROM products WHERE active=1 ORDER BY pid")},
+            {"ratings",db.query("SELECT pid,COUNT(*) AS votes,SUM(stars) AS points FROM reviews GROUP BY pid")},
+            {"contact",contactEmail(db)},{"smtp",directMail()}};
         if(r.path=="/api/me")return user(db,r,true);
         if(r.path=="/api/orders")return orders(db,user(db,r)["uid"]);
     }else if(r.method=="POST"){
@@ -212,6 +321,11 @@ void api(const Request& r,Response& res){
             j=Json::parse(r.body,nullptr,false);
             require(j.is_object(),422,"Неверный формат запроса.");
         }
+        if (r.path == "/api/feedback" && r.method == "POST") {
+            sendFeedback(r, j);
+            reply({{"ok",true}});
+            return;
+        }
         std::unique_lock<std::mutex> lock(changes,std::defer_lock);if(write)lock.lock();
         Database db(defaultEngine(),write);
         auto result=dispatch(db,r,res,j);db.commit();reply(result);
@@ -224,10 +338,13 @@ void api(const Request& r,Response& res){
 }
 }
 int runStore(int port){
+#ifndef _WIN32
+    std::signal(SIGPIPE, SIG_IGN);
+#endif
     httplib::Server server;
     server.set_payload_max_length(65536);
     server.set_default_headers({{"X-Content-Type-Options","nosniff"},{"Referrer-Policy","same-origin"},
-        {"Content-Security-Policy","default-src 'self'; frame-ancestors 'none'; object-src 'none'; base-uri 'none'; form-action 'self'"}});
+        {"Content-Security-Policy","default-src 'self'; img-src 'self' https:; frame-ancestors 'none'; object-src 'none'; base-uri 'none'; form-action 'self'"}});
     if(!server.set_mount_point("/static","static"))throw std::runtime_error("Папка static не найдена.");
     server.Get("/",[](const Request&,Response& res){res.set_file_content("static/index.html","text/html; charset=utf-8");});
     server.Get(R"(/api/.*)",api);server.Post(R"(/api/.*)",api);server.Put(R"(/api/.*)",api);
